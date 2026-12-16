@@ -1,0 +1,63 @@
+{
+  "batch": "R35_ART",
+  "source_version": "R32",
+  "status": "assets_only_not_integrated",
+  "source_game_integrated": 40,
+  "new_assets": 6,
+  "previous_art_assets": 13,
+  "portraits_after_integration_if_accepted": 59,
+  "portraits_not_yet_drawn": 0,
+  "width": 512,
+  "height": 768,
+  "format": "WebP",
+  "assets": [
+    {
+      "id": "af37_ruh_cagirici",
+      "ad": "Ruh Çağırıcı",
+      "nadirlik": "Efsanevi",
+      "file": "af37_ruh_cagirici.webp",
+      "bytes": 69342,
+      "sha256": "59e5e6da9f364c5d883d10a10d44ac5a4284493c8f4c21be638f544ebde0b8d4"
+    },
+    {
+      "id": "af37_samuray",
+      "ad": "Samuray",
+      "nadirlik": "Nadir",
+      "file": "af37_samuray.webp",
+      "bytes": 70628,
+      "sha256": "14c9c390adddfa1733a82fccc3cd9673b4f201a2a0633bb9a41fac37b2ca9016"
+    },
+    {
+      "id": "af37_savas_muhendisi",
+      "ad": "Savaş Mühendisi",
+      "nadirlik": "Efsanevi",
+      "file": "af37_savas_muhendisi.webp",
+      "bytes": 71036,
+      "sha256": "1720c8246fe55d0fb9838840cd0f2ce95f295f5d597a070070739bae2c5222eb"
+    },
+    {
+      "id": "af37_tas_devi",
+      "ad": "Taş Devi",
+      "nadirlik": "Efsanevi",
+      "file": "af37_tas_devi.webp",
+      "bytes": 84532,
+      "sha256": "060369b7c14a0e00c4af3c68abfc9239ffc09c3e3d5cb3f0664e7c0fd4533d1f"
+    },
+    {
+      "id": "af37_zehirci",
+      "ad": "Zehirci",
+      "nadirlik": "Efsanevi",
+      "file": "af37_zehirci.webp",
+      "bytes": 58466,
+      "sha256": "a8d2cc8763ae5a80e0b652363c8aa1e39ea2fbc99a4a59fcb897f1297c04894d"
+    },
+    {
+      "id": "mage",
+      "ad": "Büyücü",
+      "nadirlik": "Nadir",
+      "file": "mage.webp",
+      "bytes": 62126,
+      "sha256": "33a5f4644bc1a0bd776d095f6255f5bb0d9d805fb361edd78298b4de3a90c485"
+    }
+  ]
+}

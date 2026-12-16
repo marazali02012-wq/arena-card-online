@@ -1,0 +1,402 @@
+{
+  "source": "R32, 1d3f8a3",
+  "total": 59,
+  "integrated_at_R32": 40,
+  "new_art_ready_for_integration": 19,
+  "missing_art": 0,
+  "game_code_edited": false,
+  "integrated_baseline": [
+    {
+      "id": "af37_golge_suikastci",
+      "ad": "Gölge Suikastçı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_alize_bicakli",
+      "ad": "Alize Bıçaklı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_ayaz_kalkanlisi",
+      "ad": "Ayaz Kalkanlısı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_bulut_dalgici",
+      "ad": "Bulut Dalgıcı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_buz_zurnacisi",
+      "ad": "Buz Zurnacısı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_donuk_mizrakci",
+      "ad": "Donuk Mızrakçı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_el_arabali_topcu",
+      "ad": "El Arabalı Topçu",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_firtina_baglayici",
+      "ad": "Fırtına Bağlayıcı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_gece_yirticisi",
+      "ad": "Gece Yırtıcısı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kapi_ustasi",
+      "ad": "Kapı Ustası",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kar_fenercisi",
+      "ad": "Kar Fenercisi",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kehribar_sovalye",
+      "ad": "Kehribar Şövalye",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kiragi_dokuyucusu",
+      "ad": "Kırağı Dokuyucusu",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kirik_kuklaci",
+      "ad": "Kırık Kuklacı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kirik_saat_efendisi",
+      "ad": "Kırık Saat Efendisi",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kok_titani",
+      "ad": "Kök Titanı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_kutup_kiricisi",
+      "ad": "Kutup Kırıcısı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_mantar_davulcusu",
+      "ad": "Mantar Davulcusu",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_ocak_dovucusu",
+      "ad": "Ocak Dövücüsü",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_sedef_pervane",
+      "ad": "Sedef Pervane",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_sicrayan_kocbasi",
+      "ad": "Sıçrayan Koçbaşı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_toprak_yarici",
+      "ad": "Toprak Yarıcı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "afn_zincir_kiran",
+      "ad": "Zincir Kıran",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_golge_buyucusu",
+      "ad": "Gece Büyücüsü",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_agir_zirhli",
+      "ad": "Ağır Zırhlı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_alev_muhafizi",
+      "ad": "Alev Bekçisi",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_alev_silahcisi",
+      "ad": "Alev Silahçısı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_altin_muhafiz",
+      "ad": "Altın Muhafız",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_arbaletci",
+      "ad": "Arbaletçi",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_ates_buyucusu",
+      "ad": "Ateş Büyücüsü",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_ates_elementali",
+      "ad": "Ateş Elementali",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_buz_elementali",
+      "ad": "Buz Elementali",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_buz_muhafizi",
+      "ad": "Buz Muhafızı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_buz_sovalyesi",
+      "ad": "Buz Şövalyesi",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_cuce_savasci",
+      "ad": "Cüce Savaşçı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_dovus_ustasi",
+      "ad": "Dövüş Ustası",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_dovus_ustasi_ii",
+      "ad": "Mızrak Ustası",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_elit_kadin_savasci",
+      "ad": "Elit Kadın Savaşçı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_golge_avcisi",
+      "ad": "Gölge Avcı",
+      "status": "integrated_at_R32"
+    },
+    {
+      "id": "af37_isik_sifacisi",
+      "ad": "Işık Şifacısı",
+      "status": "integrated_at_R32"
+    }
+  ],
+  "new_art": [
+    {
+      "id": "af37_iskelet_kalkanli",
+      "ad": "İskelet Kalkanlı",
+      "nadirlik": "Sıradan",
+      "file": "af37_iskelet_kalkanli.webp",
+      "bytes": 52528,
+      "sha256": "58a5a8f91aca018d91134536b43f56fecaa93d0b4e9bdeff70084ac77ea5ada6",
+      "path": "artwork/R33/af37_iskelet_kalkanli.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_iskelet_savasci",
+      "ad": "İskelet Savaşçı",
+      "nadirlik": "Sıradan",
+      "file": "af37_iskelet_savasci.webp",
+      "bytes": 41210,
+      "sha256": "a16b892eec6e0526aea688b0fb5b360360e94b1eea1f365c98f395c071f72dff",
+      "path": "artwork/R33/af37_iskelet_savasci.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_kesifci",
+      "ad": "Keşifçi",
+      "nadirlik": "Sıradan",
+      "file": "af37_kesifci.webp",
+      "bytes": 87616,
+      "sha256": "a8af75182a668bb3196c012a9092728ccbbbd620710fc4ffc00965d37f299bc1",
+      "path": "artwork/R33/af37_kesifci.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "ad": "Kılıçlı Asker",
+      "nadirlik": "Sıradan",
+      "file": "af37_kilicli_asker.webp",
+      "bytes": 63858,
+      "sha256": "e90a2df3dc08ac8f1ff8126624141aa1060c5dfa0135ac115b9f72789f27afcb",
+      "path": "artwork/R33/af37_kilicli_asker.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_kizil_duellocu",
+      "ad": "Kızıl Düellocu",
+      "nadirlik": "Sıradan",
+      "file": "af37_kizil_duellocu.webp",
+      "bytes": 39514,
+      "sha256": "898b0b22a1c9b7c214f5b759f880a1cb858c474af5a35e409d4c6ffba502561d",
+      "path": "artwork/R33/af37_kizil_duellocu.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_kristal_golem",
+      "ad": "Kristal Golem",
+      "nadirlik": "Efsanevi",
+      "file": "af37_kristal_golem.webp",
+      "bytes": 59718,
+      "sha256": "759bd7827fa7da0179c25e9ada9fc955db6b308eb440e3610f38cba87533158f",
+      "path": "artwork/R33/af37_kristal_golem.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_lav_golemi",
+      "ad": "Lav Golemi",
+      "nadirlik": "Efsanevi",
+      "file": "af37_lav_golemi.webp",
+      "bytes": 45158,
+      "sha256": "6d373207d513639a4f59c99edf151b2adfeb22de25cf851e31fcc6e4b95bddc1",
+      "path": "artwork/R33/af37_lav_golemi.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_mavi_buyucu",
+      "ad": "Mavi Büyücü",
+      "nadirlik": "Epik",
+      "file": "af37_mavi_buyucu.webp",
+      "bytes": 51028,
+      "sha256": "1d53aebe9b0d11746d2777528f38670912cc1d1f2fed6be363b7d67fadecc28d",
+      "path": "artwork/R34/af37_mavi_buyucu.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_muhendis_nisanci",
+      "ad": "Mühendis Nişancı",
+      "nadirlik": "Epik",
+      "file": "af37_muhendis_nisanci.webp",
+      "bytes": 63920,
+      "sha256": "4e9242e7b035871bef091da6559676db52ba997ec50554ee2cd124167346cabf",
+      "path": "artwork/R34/af37_muhendis_nisanci.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_nekromanci",
+      "ad": "Nekromancı",
+      "nadirlik": "Efsanevi",
+      "file": "af37_nekromanci.webp",
+      "bytes": 48782,
+      "sha256": "f45ca27882340f39bb2e2ed53e24ef0f067bd8cf913b76b0d10de05d2aed8b71",
+      "path": "artwork/R34/af37_nekromanci.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_ork_savasci",
+      "ad": "Ork Savaşçı",
+      "nadirlik": "Nadir",
+      "file": "af37_ork_savasci.webp",
+      "bytes": 42758,
+      "sha256": "95ba3d0839197d018e7d029f505a8d91fde97a6617c2fa7f70bf80491cfaf0e7",
+      "path": "artwork/R34/af37_ork_savasci.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_orman_okcu",
+      "ad": "Orman Okçusu",
+      "nadirlik": "Sıradan",
+      "file": "af37_orman_okcu.webp",
+      "bytes": 86470,
+      "sha256": "f7210b6e5968a916b4669f3dcad0db894a0ddcc30049613c50532bcbe81ed37b",
+      "path": "artwork/R34/af37_orman_okcu.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_orman_ruhu",
+      "ad": "Orman Ruhu",
+      "nadirlik": "Epik",
+      "file": "af37_orman_ruhu.webp",
+      "bytes": 93614,
+      "sha256": "d08e41b89500a380cde671e00a6f1298767c4c6cdc54cd315dd73ac0738cb2c2",
+      "path": "artwork/R34/af37_orman_ruhu.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_ruh_cagirici",
+      "ad": "Ruh Çağırıcı",
+      "nadirlik": "Efsanevi",
+      "file": "af37_ruh_cagirici.webp",
+      "bytes": 69342,
+      "sha256": "59e5e6da9f364c5d883d10a10d44ac5a4284493c8f4c21be638f544ebde0b8d4",
+      "path": "artwork/R35/af37_ruh_cagirici.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_samuray",
+      "ad": "Samuray",
+      "nadirlik": "Nadir",
+      "file": "af37_samuray.webp",
+      "bytes": 70628,
+      "sha256": "14c9c390adddfa1733a82fccc3cd9673b4f201a2a0633bb9a41fac37b2ca9016",
+      "path": "artwork/R35/af37_samuray.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_savas_muhendisi",
+      "ad": "Savaş Mühendisi",
+      "nadirlik": "Efsanevi",
+      "file": "af37_savas_muhendisi.webp",
+      "bytes": 71036,
+      "sha256": "1720c8246fe55d0fb9838840cd0f2ce95f295f5d597a070070739bae2c5222eb",
+      "path": "artwork/R35/af37_savas_muhendisi.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_tas_devi",
+      "ad": "Taş Devi",
+      "nadirlik": "Efsanevi",
+      "file": "af37_tas_devi.webp",
+      "bytes": 84532,
+      "sha256": "060369b7c14a0e00c4af3c68abfc9239ffc09c3e3d5cb3f0664e7c0fd4533d1f",
+      "path": "artwork/R35/af37_tas_devi.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "af37_zehirci",
+      "ad": "Zehirci",
+      "nadirlik": "Efsanevi",
+      "file": "af37_zehirci.webp",
+      "bytes": 58466,
+      "sha256": "a8d2cc8763ae5a80e0b652363c8aa1e39ea2fbc99a4a59fcb897f1297c04894d",
+      "path": "artwork/R35/af37_zehirci.webp",
+      "status": "ready_not_integrated"
+    },
+    {
+      "id": "mage",
+      "ad": "Büyücü",
+      "nadirlik": "Nadir",
+      "file": "mage.webp",
+      "bytes": 62126,
+      "sha256": "33a5f4644bc1a0bd776d095f6255f5bb0d9d805fb361edd78298b4de3a90c485",
+      "path": "artwork/R35/mage.webp",
+      "status": "ready_not_integrated"
+    }
+  ]
+}
