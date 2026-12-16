@@ -1,0 +1,611 @@
+{
+  "surum": "R29",
+  "olcum": "R27 tarayıcı envanteri + R29 kaynak ve VM kayıt doğrulaması (R29 gerçek tarayıcı çalıştırılmadı).",
+  "ekleme": "araclar/ak_portre_ekle.py index.html KLASOR cikti.html — dosya adı = kimlik.webp (PNG/JPG kabul, WebP'ye çevrilir).",
+  "ozet": {
+    "toplam_kart": 59,
+    "guncel_512x768": 25,
+    "yenilenecek": 34
+  },
+  "kullanilmayan_eski_kayitlar": [
+    "guardian",
+    "healer",
+    "spearman",
+    "warrior"
+  ],
+  "kartlar": [
+    {
+      "kimlik": "af37_golge_suikastci",
+      "ad": "Gölge Suikastçı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R28 kaynak doğrulandı)",
+      "dosya_adi": "af37_golge_suikastci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS + af263GolgeArt (betik 11)",
+      "not": "Tek gömülü kaynak: af263GolgeArt; AFP94 çalışma anında referans alır."
+    },
+    {
+      "kimlik": "afn_alize_bicakli",
+      "ad": "Alize Bıçaklı",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R28 kaynak doğrulandı)",
+      "dosya_adi": "afn_alize_bicakli.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS",
+      "not": "R29: aynı eski çift kayıt tek gömülü kaynağa indirildi."
+    },
+    {
+      "kimlik": "afn_ayaz_kalkanlisi",
+      "ad": "Ayaz Kalkanlısı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R28 kaynak doğrulandı)",
+      "dosya_adi": "afn_ayaz_kalkanlisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS",
+      "not": "R29: aynı eski çift kayıt tek gömülü kaynağa indirildi."
+    },
+    {
+      "kimlik": "afn_bulut_dalgici",
+      "ad": "Bulut Dalgıcı",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R28 kaynak doğrulandı)",
+      "dosya_adi": "afn_bulut_dalgici.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_buz_zurnacisi",
+      "ad": "Buz Zurnacısı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R28 kaynak doğrulandı)",
+      "dosya_adi": "afn_buz_zurnacisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_donuk_mizrakci",
+      "ad": "Donuk Mızrakçı",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R28 kaynak doğrulandı)",
+      "dosya_adi": "afn_donuk_mizrakci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_el_arabali_topcu",
+      "ad": "El Arabalı Topçu",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R29 kaynak doğrulandı)",
+      "dosya_adi": "afn_el_arabali_topcu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_firtina_baglayici",
+      "ad": "Fırtına Bağlayıcı",
+      "nadirlik": "Mitik",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R29 kaynak doğrulandı)",
+      "dosya_adi": "afn_firtina_baglayici.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_gece_yirticisi",
+      "ad": "Gece Yırtıcısı",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R29 kaynak doğrulandı)",
+      "dosya_adi": "afn_gece_yirticisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kapi_ustasi",
+      "ad": "Kapı Ustası",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kapi_ustasi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kar_fenercisi",
+      "ad": "Kar Fenercisi",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kar_fenercisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kehribar_sovalye",
+      "ad": "Kehribar Şövalye",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kehribar_sovalye.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kiragi_dokuyucusu",
+      "ad": "Kırağı Dokuyucusu",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kiragi_dokuyucusu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kirik_kuklaci",
+      "ad": "Kırık Kuklacı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kirik_kuklaci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kirik_saat_efendisi",
+      "ad": "Kırık Saat Efendisi",
+      "nadirlik": "Mitik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kirik_saat_efendisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kok_titani",
+      "ad": "Kök Titanı",
+      "nadirlik": "Mitik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kok_titani.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_kutup_kiricisi",
+      "ad": "Kutup Kırıcısı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_kutup_kiricisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_mantar_davulcusu",
+      "ad": "Mantar Davulcusu",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_mantar_davulcusu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_ocak_dovucusu",
+      "ad": "Ocak Dövücüsü",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_ocak_dovucusu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_sedef_pervane",
+      "ad": "Sedef Pervane",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_sedef_pervane.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_sicrayan_kocbasi",
+      "ad": "Sıçrayan Koçbaşı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_sicrayan_kocbasi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_toprak_yarici",
+      "ad": "Toprak Yarıcı",
+      "nadirlik": "Mitik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_toprak_yarici.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "afn_zincir_kiran",
+      "ad": "Zincir Kıran",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "384x384",
+      "durum": "yenilenecek",
+      "dosya_adi": "afn_zincir_kiran.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_golge_buyucusu",
+      "ad": "Gece Büyücüsü",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_golge_buyucusu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_iskelet_kalkanli",
+      "ad": "İskelet Kalkanlı",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_iskelet_kalkanli.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_iskelet_savasci",
+      "ad": "İskelet Savaşçı",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_iskelet_savasci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_kesifci",
+      "ad": "Keşifçi",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_kesifci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_kilicli_asker",
+      "ad": "Kılıçlı Asker",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_kilicli_asker.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_kizil_duellocu",
+      "ad": "Kızıl Düellocu",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_kizil_duellocu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_kristal_golem",
+      "ad": "Kristal Golem",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_kristal_golem.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_lav_golemi",
+      "ad": "Lav Golemi",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_lav_golemi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_mavi_buyucu",
+      "ad": "Mavi Büyücü",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_mavi_buyucu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_muhendis_nisanci",
+      "ad": "Mühendis Nişancı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_muhendis_nisanci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_nekromanci",
+      "ad": "Nekromancı",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_nekromanci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_ork_savasci",
+      "ad": "Ork Savaşçı",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_ork_savasci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_orman_okcu",
+      "ad": "Orman Okçusu",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_orman_okcu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_orman_ruhu",
+      "ad": "Orman Ruhu",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_orman_ruhu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_ruh_cagirici",
+      "ad": "Ruh Çağırıcı",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_ruh_cagirici.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_samuray",
+      "ad": "Samuray",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_samuray.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_savas_muhendisi",
+      "ad": "Savaş Mühendisi",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_savas_muhendisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_tas_devi",
+      "ad": "Taş Devi",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_tas_devi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_zehirci",
+      "ad": "Zehirci",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "af37_zehirci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "mage",
+      "ad": "Büyücü",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x512",
+      "durum": "yenilenecek",
+      "dosya_adi": "mage.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_agir_zirhli",
+      "ad": "Ağır Zırhlı",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_agir_zirhli.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_alev_muhafizi",
+      "ad": "Alev Bekçisi",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_alev_muhafizi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_alev_silahcisi",
+      "ad": "Alev Silahçısı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_alev_silahcisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_altin_muhafiz",
+      "ad": "Altın Muhafız",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_altin_muhafiz.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_arbaletci",
+      "ad": "Arbaletçi",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_arbaletci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_ates_buyucusu",
+      "ad": "Ateş Büyücüsü",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_ates_buyucusu.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_ates_elementali",
+      "ad": "Ateş Elementali",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_ates_elementali.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_buz_elementali",
+      "ad": "Buz Elementali",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_buz_elementali.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_buz_muhafizi",
+      "ad": "Buz Muhafızı",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_buz_muhafizi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_buz_sovalyesi",
+      "ad": "Buz Şövalyesi",
+      "nadirlik": "Efsanevi",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_buz_sovalyesi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_cuce_savasci",
+      "ad": "Cüce Savaşçı",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_cuce_savasci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_dovus_ustasi",
+      "ad": "Dövüş Ustası",
+      "nadirlik": "Sıradan",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_dovus_ustasi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_dovus_ustasi_ii",
+      "ad": "Mızrak Ustası",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_dovus_ustasi_ii.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_elit_kadin_savasci",
+      "ad": "Elit Kadın Savaşçı",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_elit_kadin_savasci.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_golge_avcisi",
+      "ad": "Gölge Avcı",
+      "nadirlik": "Epik",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_golge_avcisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    },
+    {
+      "kimlik": "af37_isik_sifacisi",
+      "ad": "Işık Şifacısı",
+      "nadirlik": "Nadir",
+      "gosterilen_olcu": "512x768",
+      "durum": "guncel",
+      "dosya_adi": "af37_isik_sifacisi.webp",
+      "hedef": "512x768 WebP (2:3)",
+      "kaynak_kayit": "AFP94_MINION_CARDS"
+    }
+  ]
+}

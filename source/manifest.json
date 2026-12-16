@@ -1,0 +1,48 @@
+{
+  "version": "R29",
+  "index_sha256": "44cabe5ad04a55c4c8dc30d0159215f94a5fddf14780990601a4d63e98dfeed7",
+  "index_bytes": 42957846,
+  "parts": [
+    {
+      "path": "source/index.part00",
+      "sha256": "bd6f5100fe6f3dbcebedd97489794a9ef2b3a2f272490ba4df7b30d90574a5b7",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part01",
+      "sha256": "146e4c03081a7aad240f60b870514beee5e6cb82ec028e63e7bcd2b8132f0bd9",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part02",
+      "sha256": "fac9e2fd348c8e7b60b6ce3a05c07ac0e0ec3faa872750b3f67d64d4886bb747",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part03",
+      "sha256": "a05076e71988b7d8c2f56be11d13b4e245d3aae51a147e400c9f6d7dd6ddf7b8",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part04",
+      "sha256": "74ce675165b5a6bc1c3f707d8d7ba9895cfbaa539682e31502d83a4645c159a0",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part05",
+      "sha256": "84ac369149b1feb3e9af27aae4cfbd71b0b0fd46029b6ac7dbd874b25c68d4aa",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part06",
+      "sha256": "57187daa2e72b659b86308238b46d3ed498f027ac7c1198f3a625a2327bd0dec",
+      "bytes": 6000000
+    },
+    {
+      "path": "source/index.part07",
+      "sha256": "b04811f8cf95d0f477ddaa40ab9cf9ed07b6423c7fd4644e067df787ef5b5745",
+      "bytes": 957846
+    }
+  ],
+  "resources_sha256": "c2a1a9ced138198032ee112915271bd44348086079bda21223d66ca1f1c5c7f9"
+}
