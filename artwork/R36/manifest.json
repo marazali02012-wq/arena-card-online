@@ -1297,6 +1297,126 @@
       "layout": "portrait-v3",
       "qa": "qa/grup-06.webp",
       "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_dovus_ustasi",
+      "name": "Dövüş Ustası",
+      "rarity": "Sıradan",
+      "theme": "wood",
+      "file": "frames/af37_dovus_ustasi.webp",
+      "bytes": 12592,
+      "sha256": "5e8cffa22371847fe8b08545f73598a7a0b77a5ee30f185fe20429faa7321c26",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "8afde8c22c6909015a0acadde10654f69ff924330d52ee7e28ea242f5f27e4c4",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-07.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_dovus_ustasi_ii",
+      "name": "Mızrak Ustası",
+      "rarity": "Nadir",
+      "theme": "fire",
+      "file": "frames/af37_dovus_ustasi_ii.webp",
+      "bytes": 13982,
+      "sha256": "5a358ee76059b00757b6024032596ebd4bc316f558c805dfa67985ed97a77e04",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "e5fdf3315437f9881e55cea87f3a8317624bb768a84c9019a94e8c5623eb3cde",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-07.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_elit_kadin_savasci",
+      "name": "Elit Kadın Savaşçı",
+      "rarity": "Nadir",
+      "theme": "azure",
+      "file": "frames/af37_elit_kadin_savasci.webp",
+      "bytes": 12906,
+      "sha256": "e6d337479c59d7da782eb4f71f940509080124b58628219ba20017aeed5783d0",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "3f48b446f3f3eac05b6fd8474e6228d9ebaca6c2d978b40bd9d9613a3ef049c8",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-07.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_golge_avcisi",
+      "name": "Gölge Avcı",
+      "rarity": "Epik",
+      "theme": "shadow",
+      "file": "frames/af37_golge_avcisi.webp",
+      "bytes": 13614,
+      "sha256": "c2815468e0f18df100ee1050b3b72bcfd4d2bab222d501a899fc0c86050e4090",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "47845e4171e7e441b8ec831eb47ff7dbc2d2adc47e3d59a16dc60025d8864c8d",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-07.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_isik_sifacisi",
+      "name": "Işık Şifacısı",
+      "rarity": "Nadir",
+      "theme": "gold",
+      "file": "frames/af37_isik_sifacisi.webp",
+      "bytes": 14294,
+      "sha256": "d22c21e9fa79e268d4fe1cc08652e50f6d5d1cb76283f21fdcea99727a886188",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "0b13c30a319c51544b0ef56bd358c4e6887789fa566e7e7d29baba8f9a98b79c",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-07.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
     }
   ],
   "r36_html_sha256": "8fe475daf5e3b97abde64bd7cdfb7d6f0ece381be2c8493c46d466eade74d383",
