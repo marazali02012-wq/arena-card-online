@@ -1,0 +1,70 @@
+{
+  "batch": "R33_ART",
+  "source_version": "R32",
+  "status": "assets_only_not_integrated",
+  "source_game_integrated": 40,
+  "new_assets": 7,
+  "portraits_after_integration_if_accepted": 47,
+  "portraits_not_yet_drawn": 12,
+  "width": 512,
+  "height": 768,
+  "format": "WebP",
+  "assets": [
+    {
+      "id": "af37_iskelet_kalkanli",
+      "ad": "İskelet Kalkanlı",
+      "nadirlik": "Sıradan",
+      "file": "af37_iskelet_kalkanli.webp",
+      "bytes": 52528,
+      "sha256": "58a5a8f91aca018d91134536b43f56fecaa93d0b4e9bdeff70084ac77ea5ada6"
+    },
+    {
+      "id": "af37_iskelet_savasci",
+      "ad": "İskelet Savaşçı",
+      "nadirlik": "Sıradan",
+      "file": "af37_iskelet_savasci.webp",
+      "bytes": 41210,
+      "sha256": "a16b892eec6e0526aea688b0fb5b360360e94b1eea1f365c98f395c071f72dff"
+    },
+    {
+      "id": "af37_kesifci",
+      "ad": "Keşifçi",
+      "nadirlik": "Sıradan",
+      "file": "af37_kesifci.webp",
+      "bytes": 87616,
+      "sha256": "a8af75182a668bb3196c012a9092728ccbbbd620710fc4ffc00965d37f299bc1"
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "ad": "Kılıçlı Asker",
+      "nadirlik": "Sıradan",
+      "file": "af37_kilicli_asker.webp",
+      "bytes": 63858,
+      "sha256": "e90a2df3dc08ac8f1ff8126624141aa1060c5dfa0135ac115b9f72789f27afcb"
+    },
+    {
+      "id": "af37_kizil_duellocu",
+      "ad": "Kızıl Düellocu",
+      "nadirlik": "Sıradan",
+      "file": "af37_kizil_duellocu.webp",
+      "bytes": 39514,
+      "sha256": "898b0b22a1c9b7c214f5b759f880a1cb858c474af5a35e409d4c6ffba502561d"
+    },
+    {
+      "id": "af37_kristal_golem",
+      "ad": "Kristal Golem",
+      "nadirlik": "Efsanevi",
+      "file": "af37_kristal_golem.webp",
+      "bytes": 59718,
+      "sha256": "759bd7827fa7da0179c25e9ada9fc955db6b308eb440e3610f38cba87533158f"
+    },
+    {
+      "id": "af37_lav_golemi",
+      "ad": "Lav Golemi",
+      "nadirlik": "Efsanevi",
+      "file": "af37_lav_golemi.webp",
+      "bytes": 45158,
+      "sha256": "6d373207d513639a4f59c99edf151b2adfeb22de25cf851e31fcc6e4b95bddc1"
+    }
+  ]
+}
