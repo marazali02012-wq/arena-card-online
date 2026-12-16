@@ -1,8 +1,8 @@
-# 328 Arena Kart — R30
+# 328 Arena Kart — R31
 
 Bağımsız kart oyunu; Arena Forge Pro ve Dot projelerinden ayrıdır.
 
-R30: 28/59 portre; 31 eksik. 512×768 WebP.
+R31: 34/59 portre; 25 eksik. 512×768 WebP.
 
 ## Çalıştır
 ```sh
@@ -18,5 +18,5 @@ bash qa/run-regression.sh
 8.988 kontrollü test; gerçek maç ve fiziksel cihaz testi değildir.
 
 ## Geliştirme
-`main`: R29 tabanı; `development/r30`: aktif geliştirme (R30).
+`main`: R29 tabanı; `development/r30`: aktif geliştirme (R31).
 Yeni portre eski kaynak yerine yazılmalı, gereksiz kopya tutulmamalıdır.

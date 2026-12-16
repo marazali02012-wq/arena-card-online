@@ -1,11 +1,11 @@
 {
-  "surum": "R30",
-  "olcum": "R27 tarayıcı envanteri + R30 kaynak doğrulaması (gerçek tarayıcı testi yapılmadı).",
+  "surum": "R31",
+  "olcum": "R27 tarayıcı envanteri + R31 kaynak doğrulaması (gerçek tarayıcı testi yapılmadı).",
   "ekleme": "araclar/ak_portre_ekle.py index.html KLASOR cikti.html — dosya adı = kimlik.webp (PNG/JPG kabul, WebP'ye çevrilir).",
   "ozet": {
     "toplam_kart": 59,
-    "guncel_512x768": 28,
-    "yenilenecek": 31
+    "guncel_512x768": 34,
+    "yenilenecek": 25
   },
   "kullanilmayan_eski_kayitlar": [
     "guardian",
@@ -141,8 +141,8 @@
       "kimlik": "afn_kiragi_dokuyucusu",
       "ad": "Kırağı Dokuyucusu",
       "nadirlik": "Epik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R31 kaynak doğrulandı)",
       "dosya_adi": "afn_kiragi_dokuyucusu.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -151,8 +151,8 @@
       "kimlik": "afn_kirik_kuklaci",
       "ad": "Kırık Kuklacı",
       "nadirlik": "Epik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R31 kaynak doğrulandı)",
       "dosya_adi": "afn_kirik_kuklaci.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -161,8 +161,8 @@
       "kimlik": "afn_kirik_saat_efendisi",
       "ad": "Kırık Saat Efendisi",
       "nadirlik": "Mitik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R31 kaynak doğrulandı)",
       "dosya_adi": "afn_kirik_saat_efendisi.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -171,8 +171,8 @@
       "kimlik": "afn_kok_titani",
       "ad": "Kök Titanı",
       "nadirlik": "Mitik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R31 kaynak doğrulandı)",
       "dosya_adi": "afn_kok_titani.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -181,8 +181,8 @@
       "kimlik": "afn_kutup_kiricisi",
       "ad": "Kutup Kırıcısı",
       "nadirlik": "Epik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R31 kaynak doğrulandı)",
       "dosya_adi": "afn_kutup_kiricisi.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -191,8 +191,8 @@
       "kimlik": "afn_mantar_davulcusu",
       "ad": "Mantar Davulcusu",
       "nadirlik": "Sıradan",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R31 kaynak doğrulandı)",
       "dosya_adi": "afn_mantar_davulcusu.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
