@@ -1129,6 +1129,174 @@
       "layout": "portrait-v3",
       "qa": "qa/grup-05.webp",
       "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_arbaletci",
+      "name": "Arbaletçi",
+      "rarity": "Sıradan",
+      "theme": "iron",
+      "file": "frames/af37_arbaletci.webp",
+      "bytes": 10254,
+      "sha256": "cd3ef88fcfc8ab3a4dd221650c6d73c28b45da121d677fe966a31fe3016983c4",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "9d302cb02d326f04926d012bd88fea87d0d3001b466f16eda05c53d1b0705a8f",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_ates_buyucusu",
+      "name": "Ateş Büyücüsü",
+      "rarity": "Epik",
+      "theme": "fire",
+      "file": "frames/af37_ates_buyucusu.webp",
+      "bytes": 13490,
+      "sha256": "1958a3112bfc157cd378c7a793ae7736201397b480683bd0489d5afa5009484d",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "742afa98f0ea0f1f274a47e0face94de418bcc4f411e98bb4dbf4d5cf17c4e3d",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_ates_elementali",
+      "name": "Ateş Elementali",
+      "rarity": "Efsanevi",
+      "theme": "fire",
+      "file": "frames/af37_ates_elementali.webp",
+      "bytes": 14574,
+      "sha256": "31bd58f04a2737d9c1e4f6e249296c4ed0c59a4f8048c71244694bd9fdc21789",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "d47879b8ea06c1ea4f2b9e39d14a91f8668f84fca753f9bbf21625156ede2ab1",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_buz_elementali",
+      "name": "Buz Elementali",
+      "rarity": "Efsanevi",
+      "theme": "cold",
+      "file": "frames/af37_buz_elementali.webp",
+      "bytes": 14984,
+      "sha256": "ac013ffda2eabbe109473308fd6734c146790ddd15da2fd13e90a82b0c5b4bba",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "9d597b30f4ea4981bd2732925a4b98c991eec7a08b45267890c8f202966a1c4a",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_buz_muhafizi",
+      "name": "Buz Muhafızı",
+      "rarity": "Nadir",
+      "theme": "cold",
+      "file": "frames/af37_buz_muhafizi.webp",
+      "bytes": 13592,
+      "sha256": "ccf1629edcdafdf1e6c87abccd5107413bd4a15dba54ba14025cef0ad093eca3",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a74f71e27fd9ea67b29f161b7961aa7f6756e7c61b397996149ab0ecaa1d8b61",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_buz_sovalyesi",
+      "name": "Buz Şövalyesi",
+      "rarity": "Efsanevi",
+      "theme": "cold",
+      "file": "frames/af37_buz_sovalyesi.webp",
+      "bytes": 16226,
+      "sha256": "b80bee211926aa0203eabee3b7b8fc8ebb907a00ed10cc9d15a6c0fe447c9a5a",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "39a12dda5dd8d356527d6e93f83e009db0b362123e4067f33cf57ac2ea56a416",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_cuce_savasci",
+      "name": "Cüce Savaşçı",
+      "rarity": "Sıradan",
+      "theme": "copper",
+      "file": "frames/af37_cuce_savasci.webp",
+      "bytes": 12746,
+      "sha256": "bf1f8c48fe78023e62aec0339b3096b9c6bdab648ff62a339d04b167ac845b70",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "dbd937ce055423085eec9e25e0d5aa042e85b052a1999707d3394f78ea128b1e",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-06.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
     }
   ],
   "r36_html_sha256": "8fe475daf5e3b97abde64bd7cdfb7d6f0ece381be2c8493c46d466eade74d383",
