@@ -1,0 +1,63 @@
+{
+  "batch": "R34_ART",
+  "source_version": "R32",
+  "status": "assets_only_not_integrated",
+  "source_game_integrated": 40,
+  "new_assets": 6,
+  "previous_art_assets": 7,
+  "portraits_after_integration_if_accepted": 53,
+  "portraits_not_yet_drawn": 6,
+  "width": 512,
+  "height": 768,
+  "format": "WebP",
+  "assets": [
+    {
+      "id": "af37_mavi_buyucu",
+      "ad": "Mavi Büyücü",
+      "nadirlik": "Epik",
+      "file": "af37_mavi_buyucu.webp",
+      "bytes": 51028,
+      "sha256": "1d53aebe9b0d11746d2777528f38670912cc1d1f2fed6be363b7d67fadecc28d"
+    },
+    {
+      "id": "af37_muhendis_nisanci",
+      "ad": "Mühendis Nişancı",
+      "nadirlik": "Epik",
+      "file": "af37_muhendis_nisanci.webp",
+      "bytes": 63920,
+      "sha256": "4e9242e7b035871bef091da6559676db52ba997ec50554ee2cd124167346cabf"
+    },
+    {
+      "id": "af37_nekromanci",
+      "ad": "Nekromancı",
+      "nadirlik": "Efsanevi",
+      "file": "af37_nekromanci.webp",
+      "bytes": 48782,
+      "sha256": "f45ca27882340f39bb2e2ed53e24ef0f067bd8cf913b76b0d10de05d2aed8b71"
+    },
+    {
+      "id": "af37_ork_savasci",
+      "ad": "Ork Savaşçı",
+      "nadirlik": "Nadir",
+      "file": "af37_ork_savasci.webp",
+      "bytes": 42758,
+      "sha256": "95ba3d0839197d018e7d029f505a8d91fde97a6617c2fa7f70bf80491cfaf0e7"
+    },
+    {
+      "id": "af37_orman_okcu",
+      "ad": "Orman Okçusu",
+      "nadirlik": "Sıradan",
+      "file": "af37_orman_okcu.webp",
+      "bytes": 86470,
+      "sha256": "f7210b6e5968a916b4669f3dcad0db894a0ddcc30049613c50532bcbe81ed37b"
+    },
+    {
+      "id": "af37_orman_ruhu",
+      "ad": "Orman Ruhu",
+      "nadirlik": "Epik",
+      "file": "af37_orman_ruhu.webp",
+      "bytes": 93614,
+      "sha256": "d08e41b89500a380cde671e00a6f1298767c4c6cdc54cd315dd73ac0738cb2c2"
+    }
+  ]
+}
