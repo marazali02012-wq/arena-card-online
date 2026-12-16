@@ -1,11 +1,11 @@
 {
-  "surum": "R29",
-  "olcum": "R27 tarayıcı envanteri + R29 kaynak ve VM kayıt doğrulaması (R29 gerçek tarayıcı çalıştırılmadı).",
+  "surum": "R30",
+  "olcum": "R27 tarayıcı envanteri + R30 kaynak doğrulaması (gerçek tarayıcı testi yapılmadı).",
   "ekleme": "araclar/ak_portre_ekle.py index.html KLASOR cikti.html — dosya adı = kimlik.webp (PNG/JPG kabul, WebP'ye çevrilir).",
   "ozet": {
     "toplam_kart": 59,
-    "guncel_512x768": 25,
-    "yenilenecek": 34
+    "guncel_512x768": 28,
+    "yenilenecek": 31
   },
   "kullanilmayan_eski_kayitlar": [
     "guardian",
@@ -111,8 +111,8 @@
       "kimlik": "afn_kapi_ustasi",
       "ad": "Kapı Ustası",
       "nadirlik": "Nadir",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R30 kaynak doğrulandı)",
       "dosya_adi": "afn_kapi_ustasi.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -121,8 +121,8 @@
       "kimlik": "afn_kar_fenercisi",
       "ad": "Kar Fenercisi",
       "nadirlik": "Nadir",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R30 kaynak doğrulandı)",
       "dosya_adi": "afn_kar_fenercisi.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -131,8 +131,8 @@
       "kimlik": "afn_kehribar_sovalye",
       "ad": "Kehribar Şövalye",
       "nadirlik": "Nadir",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R30 kaynak doğrulandı)",
       "dosya_adi": "afn_kehribar_sovalye.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
