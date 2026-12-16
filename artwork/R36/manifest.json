@@ -1,0 +1,28 @@
+{
+  "base": "7e82b05a305ce217bdc07b37dc536315068d106c",
+  "source": "gorsel_yuvalari.json",
+  "total": 59,
+  "frames": [
+    {
+      "id": "af37_golge_suikastci",
+      "name": "Gölge Suikastçı",
+      "rarity": "Epik",
+      "file": "frames/af37_golge_suikastci.webp",
+      "bytes": 88278,
+      "sha256": "c698c3fe2df414514f82d31cf132129a500b00f75fb304abec195221a6fe80ba",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        70,
+        132,
+        442,
+        640
+      ],
+      "alpha_max": 1,
+      "review": "actual portrait static composite 73/77px; no game code integration",
+      "qa": "qa/golge-karsilastirma.webp"
+    }
+  ]
+}
