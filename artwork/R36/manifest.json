@@ -25,72 +25,6 @@
       "qa": "qa/golge-karsilastirma.webp"
     },
     {
-      "id": "afn_alize_bicakli",
-      "name": "Alize Bıçaklı",
-      "rarity": "Sıradan",
-      "file": "frames/afn_alize_bicakli.webp",
-      "bytes": 5986,
-      "sha256": "bbcee521a073e74014f1b7363449e1bc614ab6433c12b8d46da594a8233d70fb",
-      "size": [
-        512,
-        768
-      ],
-      "alpha_safe_rect_xyxy": [
-        28,
-        42,
-        484,
-        726
-      ],
-      "alpha_max": 0,
-      "portrait_sha256": "12b8a4a8bd34801f52b28aab89f54feaa26486ec330d20e6489c59ed1b49cc70",
-      "review": "R36 kaynak portresiyle 62/73/77/112 px statik kontrol; oyun entegrasyonu yok.",
-      "qa": "qa/cerceve-grup-01-v2.webp"
-    },
-    {
-      "id": "afn_ayaz_kalkanlisi",
-      "name": "Ayaz Kalkanlısı",
-      "rarity": "Epik",
-      "file": "frames/afn_ayaz_kalkanlisi.webp",
-      "bytes": 6824,
-      "sha256": "c1c52ca6cb81ecbc075e0ef33f8b0b3e0f687c22e5c63f366582c78c69bb82ca",
-      "size": [
-        512,
-        768
-      ],
-      "alpha_safe_rect_xyxy": [
-        28,
-        42,
-        484,
-        726
-      ],
-      "alpha_max": 0,
-      "portrait_sha256": "dbc20657701669b030d3f65f967e4b7ce91c4d1a7b66d7ae401675ebfe87afb6",
-      "review": "R36 kaynak portresiyle 62/73/77/112 px statik kontrol; oyun entegrasyonu yok.",
-      "qa": "qa/cerceve-grup-01-v2.webp"
-    },
-    {
-      "id": "afn_bulut_dalgici",
-      "name": "Bulut Dalgıcı",
-      "rarity": "Nadir",
-      "file": "frames/afn_bulut_dalgici.webp",
-      "bytes": 7774,
-      "sha256": "4020f08681ba678e22f14e828095c2b8e0a75f3593a23e1617197bce0c0d4b54",
-      "size": [
-        512,
-        768
-      ],
-      "alpha_safe_rect_xyxy": [
-        28,
-        42,
-        484,
-        726
-      ],
-      "alpha_max": 0,
-      "portrait_sha256": "1d9951415ef5b2459955a942a19f4cd4ad94aa01bbe7ecdb80c23c2b17b90d6f",
-      "review": "R36 kaynak portresiyle 62/73/77/112 px statik kontrol; oyun entegrasyonu yok.",
-      "qa": "qa/cerceve-grup-01-v2.webp"
-    },
-    {
       "id": "af37_golge_buyucusu",
       "name": "Gece Büyücüsü",
       "rarity": "Epik",
@@ -111,6 +45,106 @@
       "portrait_sha256": "041260c52ea667cb7f5add0bd157e6eba2317f9eb6a57d8b22fc4cfc00c310f0",
       "review": "R36 kaynak portresiyle 62/73/77/112 px statik kontrol; oyun entegrasyonu yok.",
       "qa": "qa/cerceve-grup-01-v2.webp"
+    },
+    {
+      "id": "afn_ayaz_kalkanlisi",
+      "name": "Ayaz Kalkanlısı",
+      "rarity": "Epik",
+      "file": "frames/afn_ayaz_kalkanlisi.webp",
+      "bytes": 22790,
+      "sha256": "bc4fa7536315bb9a40aa294bd605380e617fb9b2ef6d8a59cf26e3310c7dac43",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "dbc20657701669b030d3f65f967e4b7ce91c4d1a7b66d7ae401675ebfe87afb6",
+      "source": "1000048229.png",
+      "source_sha256": "36e6ccbeb87b25102a58fe9e013bd603b2c81fa4ca06f1689a108275fe02cbd6",
+      "layout": "portrait-v3",
+      "qa": "qa/cerceve-orijinalleri.webp",
+      "review": "R36 portresi tamamı kırpılmadan; 73 px statik denetim. Oyun içi entegrasyon yapılmadı."
+    },
+    {
+      "id": "afn_alize_bicakli",
+      "name": "Alize Bıçaklı",
+      "rarity": "Sıradan",
+      "file": "frames/afn_alize_bicakli.webp",
+      "bytes": 16668,
+      "sha256": "caf87903d0bb541823a1627b3899d0905231bcd5c90cb845474d24e8cb12f5be",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "12b8a4a8bd34801f52b28aab89f54feaa26486ec330d20e6489c59ed1b49cc70",
+      "source": "1000048230.png",
+      "source_sha256": "48dd111501f56625486a5550bd2b450b7adfd49edc8bc9b990f0ba2486d0fee2",
+      "layout": "portrait-v3",
+      "qa": "qa/cerceve-orijinalleri.webp",
+      "review": "R36 portresi tamamı kırpılmadan; 73 px statik denetim. Oyun içi entegrasyon yapılmadı."
+    },
+    {
+      "id": "afn_buz_zurnacisi",
+      "name": "Buz Zurnacısı",
+      "rarity": "Epik",
+      "file": "frames/afn_buz_zurnacisi.webp",
+      "bytes": 20494,
+      "sha256": "ccc3c6b91ade2a2e6ec930fc799838d7fa549030f9d39b074bf64e81d269ed89",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a4c9d4e84e02cbf7f74289330b899536d1a4fa901916daab7c3a14db9d9e8da9",
+      "source": "1000048233.png",
+      "source_sha256": "113a9b92825a762e32876ced463e51fcb3d968f9755f89a8ca5199f3f5eab597",
+      "layout": "portrait-v3",
+      "qa": "qa/cerceve-orijinalleri.webp",
+      "review": "R36 portresi tamamı kırpılmadan; 73 px statik denetim. Oyun içi entegrasyon yapılmadı."
+    },
+    {
+      "id": "afn_bulut_dalgici",
+      "name": "Bulut Dalgıcı",
+      "rarity": "Nadir",
+      "file": "frames/afn_bulut_dalgici.webp",
+      "bytes": 25020,
+      "sha256": "481877bb04bfe177512fdcf327e797d18e2d0d1a1ce80499f740a9aa843a007c",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "1d9951415ef5b2459955a942a19f4cd4ad94aa01bbe7ecdb80c23c2b17b90d6f",
+      "source": "1000048234.png",
+      "source_sha256": "d31e7b11142e8f8fd6ddc4438995ef3757d797bacd10a815187a8f1e00f59d27",
+      "layout": "portrait-v3",
+      "qa": "qa/cerceve-orijinalleri.webp",
+      "review": "R36 portresi tamamı kırpılmadan; 73 px statik denetim. Oyun içi entegrasyon yapılmadı."
     }
   ],
   "r36_html_sha256": "8fe475daf5e3b97abde64bd7cdfb7d6f0ece381be2c8493c46d466eade74d383",
@@ -154,5 +188,77 @@
       ]
     },
     "note": "Scale the composed card uniformly. Use actual game stats; boxes are visual slots only. No game code changed."
-  }
+  },
+  "frame_layout_v3": {
+    "canvas": [
+      512,
+      768
+    ],
+    "portraitBounds": [
+      38,
+      57,
+      474,
+      711
+    ],
+    "contain": true,
+    "statBoxes": {
+      "energy": [
+        447,
+        13,
+        483,
+        39
+      ],
+      "class": [
+        52,
+        725,
+        97,
+        752
+      ],
+      "attack": [
+        206,
+        725,
+        284,
+        752
+      ],
+      "health": [
+        379,
+        725,
+        462,
+        752
+      ]
+    },
+    "note": "Do not overlay frame on full-bleed portrait. Render artwork into its full 2:3 inset; scale card as one unit. Confirm actual badge collision in game."
+  },
+  "original_reference_status": [
+    {
+      "file": "1000048229.png",
+      "id": "afn_ayaz_kalkanlisi",
+      "reason": "Mor buz kalkanı ve R36 portresi."
+    },
+    {
+      "file": "1000048230.png",
+      "id": "afn_alize_bicakli",
+      "reason": "Gümüş çift bıçak ve R36 portresi."
+    },
+    {
+      "file": "1000048231.png",
+      "id": "af37_golge_suikastci",
+      "reason": "Mor çift hançerli pilot; mevcut dosya korunur."
+    },
+    {
+      "file": "1000048232.png",
+      "id": null,
+      "reason": "Mavi kanatlı çizimin özgün sahibi doğrulanmadı; görsel aday havuzunda, oyuna bağlanmadı."
+    },
+    {
+      "file": "1000048233.png",
+      "id": "afn_buz_zurnacisi",
+      "reason": "Mor üst bezemenin boynuz biçimi; önceki üretim notunda Buz Zurnacısı adı geçiyor."
+    },
+    {
+      "file": "1000048234.png",
+      "id": "afn_bulut_dalgici",
+      "reason": "Turuncu kanatlı mekanik balık motifi, R36 portresiyle eşleşir; Kapı Ustası değildir."
+    }
+  ]
 }
