@@ -433,6 +433,270 @@
       "layout": "portrait-v3",
       "qa": "qa/grup-02.webp",
       "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "afn_mantar_davulcusu",
+      "name": "Mantar Davulcusu",
+      "rarity": "Sıradan",
+      "theme": "wood",
+      "file": "frames/afn_mantar_davulcusu.webp",
+      "bytes": 12080,
+      "sha256": "104a010f3acb18f0da6f503d596e2471556593268672d9df7bb691c29f6dd3ca",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a20b9314edeec513f6728283862bd396005b3e3991cdc85636a429049916dd06",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "afn_ocak_dovucusu",
+      "name": "Ocak Dövücüsü",
+      "rarity": "Sıradan",
+      "theme": "fire",
+      "file": "frames/afn_ocak_dovucusu.webp",
+      "bytes": 12452,
+      "sha256": "a56c9bd06b4fa7b15da248434fb58fe6638135312099a65b492664b7a33ad58e",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "d492c2a4a62c8a90f815b1bb034af9339f39d3d7b8dd2098317da44e42a76384",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "afn_sedef_pervane",
+      "name": "Sedef Pervane",
+      "rarity": "Nadir",
+      "theme": "wind",
+      "file": "frames/afn_sedef_pervane.webp",
+      "bytes": 14188,
+      "sha256": "fbf8cfad58d8145dc91cd7b96220d86f90c51af2a068e18df3771249ec31dd43",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "3df3236b8b6cab825c9777c4c073e9d4e866d9a131d5cb2b8b0926f62cd89e62",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "afn_sicrayan_kocbasi",
+      "name": "Sıçrayan Koçbaşı",
+      "rarity": "Epik",
+      "theme": "copper",
+      "file": "frames/afn_sicrayan_kocbasi.webp",
+      "bytes": 13914,
+      "sha256": "1e5000c02f78c7efaa6678a12be1687a3fbd9ade73ab350628e9f850518ca06e",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "1d917cafa1148c4367ab81254a35cb0a5d461f10e5a1ff45f33fda6490477b59",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "afn_toprak_yarici",
+      "name": "Toprak Yarıcı",
+      "rarity": "Mitik",
+      "theme": "stone",
+      "file": "frames/afn_toprak_yarici.webp",
+      "bytes": 13698,
+      "sha256": "bdd0e1da063774b04a915a85f5ec66c43046363e777cd8be49d2562a6b5ad736",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "2946e3b37598846a8f0535a1da66fbfde31e6286171b589c07e88c3af69bd3a0",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "afn_zincir_kiran",
+      "name": "Zincir Kıran",
+      "rarity": "Epik",
+      "theme": "iron",
+      "file": "frames/afn_zincir_kiran.webp",
+      "bytes": 14216,
+      "sha256": "8ad8ced504e5d776a8b5798d9de31c4db03cda11b1a8e0ec4e0745f8839491ad",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a7c5bdc7540116c73a28b3c154904a2f478a41e6ab637c995886e6fd60f814da",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_iskelet_kalkanli",
+      "name": "İskelet Kalkanlı",
+      "rarity": "Sıradan",
+      "theme": "bone",
+      "file": "frames/af37_iskelet_kalkanli.webp",
+      "bytes": 12096,
+      "sha256": "5caeea0c25fcf2d7a2bfb1fe3da7e64d660bf289653889247f1fa04bf51c5305",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "58a5a8f91aca018d91134536b43f56fecaa93d0b4e9bdeff70084ac77ea5ada6",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_iskelet_savasci",
+      "name": "İskelet Savaşçı",
+      "rarity": "Sıradan",
+      "theme": "bone",
+      "file": "frames/af37_iskelet_savasci.webp",
+      "bytes": 12784,
+      "sha256": "e259740c6032e60cf29cbf6e350463f7267df2a71897b9c3e541026bc46a407c",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a16b892eec6e0526aea688b0fb5b360360e94b1eea1f365c98f395c071f72dff",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_kesifci",
+      "name": "Keşifçi",
+      "rarity": "Sıradan",
+      "theme": "wood",
+      "file": "frames/af37_kesifci.webp",
+      "bytes": 12438,
+      "sha256": "e75c0d0bff49eb4f6ee6735f0fd36b464cdb1c6e73f9cc75301ac67724794b4f",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a8af75182a668bb3196c012a9092728ccbbbd620710fc4ffc00965d37f299bc1",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "name": "Kılıçlı Asker",
+      "rarity": "Sıradan",
+      "theme": "azure",
+      "file": "frames/af37_kilicli_asker.webp",
+      "bytes": 11562,
+      "sha256": "4ac2e4a504545453179de1ca053c413596525efc73d9cecc3263c13d14640981",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "e90a2df3dc08ac8f1ff8126624141aa1060c5dfa0135ac115b9f72789f27afcb",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_kizil_duellocu",
+      "name": "Kızıl Düellocu",
+      "rarity": "Sıradan",
+      "theme": "fire",
+      "file": "frames/af37_kizil_duellocu.webp",
+      "bytes": 13166,
+      "sha256": "78045a0c5476ff484d1515ac097e19d408cdb734e701885d973f5817b169bf4c",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "898b0b22a1c9b7c214f5b759f880a1cb858c474af5a35e409d4c6ffba502561d",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-03.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
     }
   ],
   "r36_html_sha256": "8fe475daf5e3b97abde64bd7cdfb7d6f0ece381be2c8493c46d466eade74d383",
