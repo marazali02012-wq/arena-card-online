@@ -1,0 +1,75 @@
+{
+  "edits": [
+    [
+      679,
+      680,
+      24,
+      121,
+      "3"
+    ],
+    [
+      57442,
+      57442,
+      0,
+      0,
+      " // The planner sees only its own cards and the opposing public board.\n function choose({hand,board,energy},opponents,round){\n   let best=[],value=-Infinity;\n   function search(cards,line,left,moves){\n     const targets=opponents.map(c=>c&&{...c});\n     let damage=0,kills=0,power=0,health=0;\n     line.forEach((u,p)=>{\n       if(!u)return;\n       health+=u.hp;\n       const order=priority(u.role,p);\n       if(!order.length)return;\n       power+=u.atk;\n       const k=order.find(z=>targets[z]);\n       if(k===undefined)return;\n       const v=targets[k];\n       damage+=Math.min(u.atk,v.hp);\n       if((v.hp-=u.atk)<=0){kills++;removeSlot(targets,k);}\n     });\n     const score=round>=24?health+damage:\n       2*damage+25*kills+power+health*.2+left*2;\n     if(score>value){value=score;best=moves;}\n     const k=line.indexOf(null);\n     if(!allowedSlot(line,k))return;\n     cards.forEach((c,i)=>{\n       if(!Number.isFinite(c.cost)||c.cost<0||c.cost>left)return;\n       if(round<24&&!priority(c.role,k).length){\n         // A ranged-only hand needs a front guard to unlock the rear.\n         if(k!==front||cards.some(x=>priority(x.role,k).length&&x.cost<=left+2))return;\n       }\n       const next=line.slice();next[k]=c;\n       search(cards.filter((_,j)=>i!==j),next,left-c.cost,[...moves,{i,k}]);\n     });\n   }\n   search(hand,board,energy,[]);\n   return best;\n }\n"
+    ],
+    [
+      57461,
+      57462,
+      176,
+      8,
+      "remaining:Math.max(0,v.hp),"
+    ],
+    [
+      57473,
+      57480,
+      21,
+      1,
+      "if(turn>1)next(b);promote(b);\n    for(const move of choose(b,a.board,turn)){\n      if(!field(b,move.i,move.k))break;\n    }"
+    ],
+    [
+      57495,
+      57496,
+      1,
+      15,
+      "let presentation=null, timer=0;\n const internal=()=>presentation||"
+    ],
+    [
+      57532,
+      57536,
+      1,
+      1,
+      "// Resolve once in the engine. Display each strike against the board before\n // that strike, keeping a lethal target mounted through projectile impact.\n const changed=()=>document.dispatchEvent(new Event('ak58-turn-changed'));"
+    ],
+    [
+      57537,
+      57540,
+      9,
+      3,
+      "before=internal();if(!playing||!before||before.phase!=='plan'||!g.end(before.turn))return false;\n   const session=epoch,t=before.turn;\n   function later(ms,fn){\n     timer=setTimeout(()=>{if(session===epoch&&playing)fn();},ms);\n   }\n   function replay(who,prior){\n     const result=g.snapshot(),side=who==='ally'?'b':'a',board=prior[side].board;\n     presentation={...result,[side]:{...result[side],board}};\n     const batch=result.last.filter(hit=>hit.who===who);\n     function complete(){\n       presentation=null;\n       if(result.finished){\n         playing=false;resultCode(result.finished);changed();\n       }else if(who==='ally'){\n         if(g.reply(t)){replay('enemy',result);changed();}\n       }else if(g.begin(t))changed();\n     }\n     function launch(i){\n       const hit=batch[i],target=board[hit.to];\n       hits.set(hit.sourceInstance,(hits.get(hit.sourceInstance)||0)+1);\n       events.push(event(hit,'damage'));changed();\n       // Normal projectile flight is 38% of its 380 ms lifetime.\n       later(144,()=>{\n         target.hp=hit.remaining;changed();\n         const next=()=>i+1<batch.length?launch(i+1):complete();\n         if(!hit.dead){later(236,next);return;}\n         later(80,()=>{\n           events.push(event(hit,'death'));\n           AK38Turn.removeSlot(board,hit.to);changed();\n           later(i+1<batch.length?220:480,next);\n         });\n       });\n     }\n     if(batch.length)later(who==='enemy'?130:16,()=>launch(0));\n     else later(260,complete);\n   }\n   replay('ally',before"
+    ],
+    [
+      57542,
+      57543,
+      10,
+      64,
+      "resultCode(winner){result=({ally:'win',enemy:'loss',draw:'draw'})[winner];}\n function quit(){clearTimeout(timer);presentation=null;"
+    ],
+    [
+      57546,
+      57547,
+      165,
+      1734,
+      "3"
+    ],
+    [
+      57706,
+      57707,
+      176,
+      776,
+      "3"
+    ]
+  ],
+  "sha256": "81986ef523f7b68a067a54e6a4de6b1e119a3efe0d0f51c3be6ff108f4d36827"
+}
