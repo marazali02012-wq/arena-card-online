@@ -1,11 +1,11 @@
 {
-  "surum": "R31",
-  "olcum": "R27 tarayıcı envanteri + R31 kaynak doğrulaması (gerçek tarayıcı testi yapılmadı).",
+  "surum": "R32",
+  "olcum": "R27 tarayıcı envanteri + R32 kaynak doğrulaması (gerçek tarayıcı testi yapılmadı).",
   "ekleme": "araclar/ak_portre_ekle.py index.html KLASOR cikti.html — dosya adı = kimlik.webp (PNG/JPG kabul, WebP'ye çevrilir).",
   "ozet": {
     "toplam_kart": 59,
-    "guncel_512x768": 34,
-    "yenilenecek": 25
+    "guncel_512x768": 40,
+    "yenilenecek": 19
   },
   "kullanilmayan_eski_kayitlar": [
     "guardian",
@@ -201,8 +201,8 @@
       "kimlik": "afn_ocak_dovucusu",
       "ad": "Ocak Dövücüsü",
       "nadirlik": "Sıradan",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R32 kaynak doğrulandı)",
       "dosya_adi": "afn_ocak_dovucusu.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -211,8 +211,8 @@
       "kimlik": "afn_sedef_pervane",
       "ad": "Sedef Pervane",
       "nadirlik": "Nadir",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R32 kaynak doğrulandı)",
       "dosya_adi": "afn_sedef_pervane.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -221,8 +221,8 @@
       "kimlik": "afn_sicrayan_kocbasi",
       "ad": "Sıçrayan Koçbaşı",
       "nadirlik": "Epik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R32 kaynak doğrulandı)",
       "dosya_adi": "afn_sicrayan_kocbasi.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -231,8 +231,8 @@
       "kimlik": "afn_toprak_yarici",
       "ad": "Toprak Yarıcı",
       "nadirlik": "Mitik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R32 kaynak doğrulandı)",
       "dosya_adi": "afn_toprak_yarici.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -241,8 +241,8 @@
       "kimlik": "afn_zincir_kiran",
       "ad": "Zincir Kıran",
       "nadirlik": "Epik",
-      "gosterilen_olcu": "384x384",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R32 kaynak doğrulandı)",
       "dosya_adi": "afn_zincir_kiran.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
@@ -251,8 +251,8 @@
       "kimlik": "af37_golge_buyucusu",
       "ad": "Gece Büyücüsü",
       "nadirlik": "Epik",
-      "gosterilen_olcu": "512x512",
-      "durum": "yenilenecek",
+      "gosterilen_olcu": "512x768 (kaynak; tarayıcı doğrulanmadı)",
+      "durum": "guncel (R32 kaynak doğrulandı)",
       "dosya_adi": "af37_golge_buyucusu.webp",
       "hedef": "512x768 WebP (2:3)",
       "kaynak_kayit": "AFP94_MINION_CARDS"
