@@ -23,6 +23,100 @@
       "alpha_max": 1,
       "review": "actual portrait static composite 73/77px; no game code integration",
       "qa": "qa/golge-karsilastirma.webp"
+    },
+    {
+      "id": "afn_alize_bicakli",
+      "name": "Alize Bıçaklı",
+      "rarity": "Sıradan",
+      "file": "frames/afn_alize_bicakli.webp",
+      "bytes": 57626,
+      "sha256": "458f5bfa32169e5ca8fc57ef1bbb1c3a7b3276d01a468ee9dec07be3fa20e4d9",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        70,
+        132,
+        442,
+        640
+      ],
+      "alpha_max": 1,
+      "source": "Kullanıcı tarafından verilen çizim 30 (yeniden boyutlandırılmış)",
+      "r36_portrait_sha256": "12b8a4a8bd34801f52b28aab89f54feaa26486ec330d20e6489c59ed1b49cc70",
+      "qa": "qa/cerceve-grup-01.webp",
+      "review": "R36 kaynak portresi ile statik görsel kompozit; oyun entegrasyonu yapılmadı."
+    },
+    {
+      "id": "afn_ayaz_kalkanlisi",
+      "name": "Ayaz Kalkanlısı",
+      "rarity": "Epik",
+      "file": "frames/afn_ayaz_kalkanlisi.webp",
+      "bytes": 61566,
+      "sha256": "3983db9a86872cbd1d768ad5c1bfedaa2a4855828c5b16f039a207eabde27284",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        70,
+        132,
+        442,
+        640
+      ],
+      "alpha_max": 1,
+      "source": "Kullanıcı tarafından verilen çizim 29 (yeniden boyutlandırılmış)",
+      "r36_portrait_sha256": "dbc20657701669b030d3f65f967e4b7ce91c4d1a7b66d7ae401675ebfe87afb6",
+      "qa": "qa/cerceve-grup-01.webp",
+      "review": "R36 kaynak portresi ile statik görsel kompozit; oyun entegrasyonu yapılmadı."
+    },
+    {
+      "id": "afn_bulut_dalgici",
+      "name": "Bulut Dalgıcı",
+      "rarity": "Nadir",
+      "file": "frames/afn_bulut_dalgici.webp",
+      "bytes": 54920,
+      "sha256": "23bcfc9bc8b4362eccce2bf23b6ab1e33d28c9d9eda6996a7e9c6a68fd12b193",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        70,
+        132,
+        442,
+        640
+      ],
+      "alpha_max": 1,
+      "source": "Kullanıcı tarafından verilen çizim 32 (yeniden boyutlandırılmış)",
+      "r36_portrait_sha256": "1d9951415ef5b2459955a942a19f4cd4ad94aa01bbe7ecdb80c23c2b17b90d6f",
+      "qa": "qa/cerceve-grup-01.webp",
+      "review": "R36 kaynak portresi ile statik görsel kompozit; oyun entegrasyonu yapılmadı."
+    },
+    {
+      "id": "af37_golge_buyucusu",
+      "name": "Gece Büyücüsü",
+      "rarity": "Epik",
+      "file": "frames/af37_golge_buyucusu.webp",
+      "bytes": 62444,
+      "sha256": "afd4e8d5b26e5efb82a9452bb835d4a3a5d757415397f0009a6911d3e03311ec",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        70,
+        132,
+        442,
+        640
+      ],
+      "alpha_max": 1,
+      "source": "Kullanıcı tarafından verilen çizim 33 (yeniden boyutlandırılmış)",
+      "r36_portrait_sha256": "041260c52ea667cb7f5add0bd157e6eba2317f9eb6a57d8b22fc4cfc00c310f0",
+      "qa": "qa/cerceve-grup-01.webp",
+      "review": "R36 kaynak portresi ile statik görsel kompozit; oyun entegrasyonu yapılmadı."
     }
-  ]
+  ],
+  "r36_drive_zip_sha256": "2a339659d1ef81c657f57811876059d8a15958efb67e78c09239b42a7ac4b21d",
+  "r36_html_sha256": "8fe475daf5e3b97abde64bd7cdfb7d6f0ece381be2c8493c46d466eade74d383"
 }
