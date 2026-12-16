@@ -937,6 +937,198 @@
       "layout": "portrait-v3",
       "qa": "qa/grup-04.webp",
       "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_savas_muhendisi",
+      "name": "Savaş Mühendisi",
+      "rarity": "Efsanevi",
+      "theme": "copper",
+      "file": "frames/af37_savas_muhendisi.webp",
+      "bytes": 14508,
+      "sha256": "0b778d10a52ec1a35ac7a7eebc4eba5ca7b5c55d925d017909fcca68a193e113",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "1720c8246fe55d0fb9838840cd0f2ce95f295f5d597a070070739bae2c5222eb",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_tas_devi",
+      "name": "Taş Devi",
+      "rarity": "Efsanevi",
+      "theme": "stone",
+      "file": "frames/af37_tas_devi.webp",
+      "bytes": 15424,
+      "sha256": "5f38cbf622572e2f90dc4e7cca32873f37ef519fb98740e5d4002c3ea5c1b48c",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "060369b7c14a0e00c4af3c68abfc9239ffc09c3e3d5cb3f0664e7c0fd4533d1f",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_zehirci",
+      "name": "Zehirci",
+      "rarity": "Efsanevi",
+      "theme": "venom",
+      "file": "frames/af37_zehirci.webp",
+      "bytes": 14530,
+      "sha256": "543cee54af0b9263f020db9e0e9edd3e1e270d38867659fb807956c675d8438b",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "a8d2cc8763ae5a80e0b652363c8aa1e39ea2fbc99a4a59fcb897f1297c04894d",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "mage",
+      "name": "Büyücü",
+      "rarity": "Nadir",
+      "theme": "fire",
+      "file": "frames/mage.webp",
+      "bytes": 14008,
+      "sha256": "108d2c5d08dd6d73e346b03e97262ccb2adf5f566fb9c5b38cb312c7ad4fd85c",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "33a5f4644bc1a0bd776d095f6255f5bb0d9d805fb361edd78298b4de3a90c485",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_agir_zirhli",
+      "name": "Ağır Zırhlı",
+      "rarity": "Efsanevi",
+      "theme": "iron",
+      "file": "frames/af37_agir_zirhli.webp",
+      "bytes": 15416,
+      "sha256": "5a5fbf9083d7d648bb532cecdae5c9088a52ecd559a5db4da569c6ba053643a3",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "ddb16b924e26cfc61c36e03cba144c655774e21b6deae838244d41f66506e0cd",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_alev_muhafizi",
+      "name": "Alev Bekçisi",
+      "rarity": "Epik",
+      "theme": "fire",
+      "file": "frames/af37_alev_muhafizi.webp",
+      "bytes": 13382,
+      "sha256": "5f242636954a667b90d2e1310b218d2a6e9887e3ece2b69aff8cffef9747b16b",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "5a8da53dfe0db4c5eada195d77f04a26cdffe3cd836e22e999ffb7ef1b6038a8",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_alev_silahcisi",
+      "name": "Alev Silahçısı",
+      "rarity": "Epik",
+      "theme": "fire",
+      "file": "frames/af37_alev_silahcisi.webp",
+      "bytes": 13184,
+      "sha256": "1d49ee6d1448d72805e077eb4b7d1f9e4e926bd7f0bd01424fc48cfbd2d3ee6c",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "7a0220c7c140358c0842b18218aee1c41391bf56ee2eef6c3926e877c3f6132a",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
+    },
+    {
+      "id": "af37_altin_muhafiz",
+      "name": "Altın Muhafız",
+      "rarity": "Efsanevi",
+      "theme": "gold",
+      "file": "frames/af37_altin_muhafiz.webp",
+      "bytes": 14760,
+      "sha256": "755fc936a75f8f6e1f3de41efe799eed86429667dfe4d759b0803e9071d0a1cb",
+      "size": [
+        512,
+        768
+      ],
+      "alpha_safe_rect_xyxy": [
+        38,
+        57,
+        474,
+        711
+      ],
+      "alpha_max": 0,
+      "portrait_sha256": "407a9b6aced72e9181ab47b2bc699c099f88fa325bd342e19627f034b7981693",
+      "layout": "portrait-v3",
+      "qa": "qa/grup-05.webp",
+      "review": "R36 portre hash matched; frame/portrait pixel isolation and contact sheet at small card scale. Game integration pending."
     }
   ],
   "r36_html_sha256": "8fe475daf5e3b97abde64bd7cdfb7d6f0ece381be2c8493c46d466eade74d383",

@@ -1,0 +1,15 @@
+{
+  "source": "R36",
+  "portraits_checked_against_duet_browser_inventory": 8,
+  "unique_frame_hashes": 8,
+  "transparent_apertures": 8,
+  "visible_unclipped_portrait_matches": 8,
+  "small_widths_px": [
+    62,
+    73,
+    77,
+    110
+  ],
+  "small_scale_checks": 32,
+  "game_integration_tested": false
+}
