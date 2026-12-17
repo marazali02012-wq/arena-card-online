@@ -5,8 +5,8 @@
    const elapsed=p*f.life, flight=Math.min(1,elapsed/144);
    const q=clamp((elapsed-144)/(f.life-144),0,1);
    const magic=f.family==='magic', ranged=f.family==='range';
-   const ink=magic?'#a68aff':ranged?'#59e4d4':'#ff962c';
-   const light=magic?'#f8daff':ranged?'#e0ffef':'#fff5b5';
+   const ink=magic?'#ff922c':'#ffc65e';
+   const light='#fff7d1';
    const angle=Math.atan2(dy,dx);
    c.save();
    // Keep the attack/health strips readable as projectiles cross lanes.
@@ -23,57 +23,47 @@
        c.rotate(angle);
        const d=Math.hypot(dx,dy)/scale;
        if(magic||ranged){
-         c.translate(-d*.74*(1-flight),0);
-         const tail=Math.min(50,d*flight*.72);
-         const g=c.createLinearGradient(-tail,0,0,0);
-         g.addColorStop(0,'transparent');
-         g.addColorStop(1,ink);
-         line(c,[[-tail,0],[0,0]],g,magic?6:3);
+         c.translate(-d*.82*(1-flight),0);
          if(ranged){
-           line(c,[[-19,0],[3,0]],light,2);
-           line(c,[[-7,-5],[4,0],[-7,5]],ink,3);
-           line(c,[[-5,-3],[4,0],[-5,3]],'#fff',1.4);
-           line(c,[[-22,-4],[-17,0],[-22,4]],light,2);
+           line(c,[[-33,0],[3,0]],'#442625',5);
+           line(c,[[-33,0],[3,0]],'#efc387',2);
+           line(c,[[-32,-4],[-25,0],[-32,4]],light,3);
+           c.beginPath();c.moveTo(9,0);c.lineTo(-6,-6);
+           c.lineTo(-3,0);c.lineTo(-6,6);c.closePath();
+           c.fillStyle='#fffbea';c.fill();c.strokeStyle='#594545';c.lineWidth=1.3;c.stroke();
          }else{
-           c.rotate(flight*4);
-           c.strokeStyle=ink;c.lineWidth=2;
-           c.beginPath();c.ellipse(0,0,11,5,0,0,Math.PI*2);c.stroke();
-           circle(c,0,0,6,ink);circle(c,0,0,3.5,'white');
-           circle(c,11,0,2,light);circle(c,-11,0,2,light);
+           const g=c.createLinearGradient(-39,0,0,0);
+           g.addColorStop(0,'transparent');g.addColorStop(1,'#ffc35d');
+           line(c,[[-39,0],[0,0]],g,11);
+           circle(c,0,0,9,ink);circle(c,0,0,6,'#ffe276');circle(c,2,-1,3,light);
          }
        }else{
-         c.translate(-Math.min(60,d*.45)*(1-flight),0);
-         c.rotate(-.85+flight*1.3);
-         c.beginPath();c.moveTo(-14,-29);
-         c.quadraticCurveTo(22,0,-14,29);
-         c.quadraticCurveTo(8,0,-14,-29);
-         c.fillStyle=ink;c.fill();
-         c.beginPath();c.moveTo(-14,-29);c.quadraticCurveTo(22,0,-14,29);
-         c.strokeStyle=light;c.lineWidth=2;c.stroke();
+         // A narrow glint follows the advancing card instead of a flying crescent.
+         c.translate(-d*(.72-.56*flight*flight),0);
+         c.rotate(.65-flight*1.2);
+         line(c,[[-9,0],[11,0]],'#714626',5);
+         line(c,[[-9,0],[11,0]],light,2);
+         line(c,[[-4,-4],[-4,4]],ink,2);
        }
      }
    }else{
      if(!f.still){
-       c.globalAlpha=(1-q)**2;
-       if(magic){
-         circle(c,0,0,9+q*30,ink,2);
-         circle(c,0,0,6+q*21,light,1);
+       c.globalAlpha=(1-q)**3;
+       c.rotate(angle);
+       c.beginPath();
+       for(let i=0;i<12;i++){
+         const theta=i*Math.PI/6, r=(i%2?8:24)*(1+.55*q);
+         c.lineTo(Math.cos(theta)*r,Math.sin(theta)*r);
        }
-       c.save();c.rotate(angle);
-       const n=magic?6:ranged?4:8;
-       for(let i=0;i<n;i++){
-         c.rotate(2*Math.PI/n);
-         const r=4+q*24, len=(i%2?9:19)*(1-q);
-         line(c,[[r,0],[r+len,0]],ink,3);
-         line(c,[[r,0],[r+len*.75,0]],light,1.5);
-       }
-       c.restore();
+       c.closePath();c.fillStyle=light;c.fill();
+       c.strokeStyle=ink;c.lineWidth=2;c.stroke();
+       c.rotate(-angle);
      }
      if(f.amount>0){
        c.globalAlpha=clamp((1-q)*4,0,1);
-       c.font='900 16px system-ui';c.textAlign='center';
-       c.lineWidth=3.5;c.strokeStyle='#130e21';c.fillStyle=light;
-       const y=-19-(f.still?0:10*q), label='−'+Math.round(f.amount);
+       c.font='900 19px system-ui';c.textAlign='center';
+       c.lineWidth=3.5;c.strokeStyle='#130e21';c.fillStyle='#ff9553';
+       const y=-21-(f.still?0:10*q), label='−'+Math.round(f.amount);
        c.strokeText(label,0,y);c.fillText(label,0,y);
      }
    }

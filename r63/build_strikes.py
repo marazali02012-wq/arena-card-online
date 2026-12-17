@@ -11,6 +11,12 @@ def build(source, output):
     data = source.read_bytes()
     if hashlib.sha256(data).hexdigest() != json.loads((ROOT / 'changes.json').read_text())['sha256']:
         raise ValueError('Expected verified R63 HTML')
+    pose = data.index(b'  if(r.attack){', data.index(b'const AKReaction=(()=>'))
+    hit = data.index(b'  if(r.hit){', pose)
+    data = data[:pose] + (ROOT / 'attack_pose.js').read_bytes() + data[hit:]
+    data = data.replace(b'y:clamp(y,-q*.20,q*.20),rot:clamp(rot,-5,5)',
+                        b'y:clamp(y,-q*.30,q*.30),rot:clamp(rot,-7,7)', 1)
+    data = data.replace(b"life:kind==='attack'?life:", b"life:kind==='attack'?Math.max(340,life):", 1)
     start = data.index(b'const AKFX=(()=>')
     end = data.index(b'const AK38Turn=', start)
     fx = data[start:end].decode()
