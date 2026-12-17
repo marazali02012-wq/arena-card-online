@@ -1,0 +1,52 @@
+/* A single board with ranks 2-1-3. Keep lane hit areas intact. */
+#ak328 .akboard {
+  position:relative;isolation:isolate;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.31' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' opacity='.13' filter='url(%23n)' d='M0 0H128V128H0Z'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at center,transparent 34%,#1e111bb5 100%),
+    linear-gradient(176deg,#714042,#98534b 48%,#784046 56%,#573346);
+  box-shadow:inset 0 0 26px #24141b, inset 0 0 0 5px #251820;
+}
+#ak328 .akboard::before,#ak328 .akboard::after {
+  content:"";position:absolute;pointer-events:none;top:50%;left:50%;
+}
+#ak328 .akboard::before {
+  width:97%;height:3px;transform:translate(-50%,-50%);
+  background:linear-gradient(90deg,#855233,#e3b77c 24%,#9f6541 46%,#f9db9c 50%,#9f6541 54%,#e3b77c 76%,#855233);
+  box-shadow:0 1px #3a2021,0 -1px #512727;
+}
+#ak328 .akboard::after {
+  width:9px;height:9px;border:1px solid #ffde91;transform:translate(-50%,-50%) rotate(45deg);
+  background:linear-gradient(145deg,#d4faff,#488eac 46%,#172e55 51%,#6fcae9);
+  box-shadow:0 0 0 2px #4b2823,0 0 0 3px #cc975f;z-index:-1;
+}
+#ak328 .akboard .aklane {
+  border-image:none!important;border:1px solid transparent;background:transparent;box-shadow:none;
+}
+#ak328 .aklane::before,#ak328 .aklane .aklabel,#ak328 .aklane.akfull .akdrop {display:none}
+#ak328 .aklane .akdrop {
+  top:75%;bottom:auto;left:50%;transform:translate(-50%,-50%);width:92%;
+  border:1px solid #cf995d75;border-radius:9px;line-height:16px;
+  color:#ffe5bd;background:#391e26cc;font-size:8px;
+}
+#ak328 .aklane .akghost {
+  border-image:none!important;border:1px dashed #f1c99c88;background:#35142138;
+  box-shadow:inset 0 0 15px #3917227a;color:#f2d0af;
+  font:700 22px Georgia,serif;display:grid;place-items:start center;padding-top:10px;
+}
+#ak328 .aklane.ak17valid .akghost:not(.enemy){outline:2px solid #9ae6a4}
+#ak328 .aklane.ak17bad .akghost:not(.enemy){outline:2px solid #ff817d}
+#ak328 .akunit .akhp .akvalues{column-gap:20%;padding:0}
+#ak328 .akunit .akhp .akvalues b{gap:1px;border:none;font-size:min(var(--aknum),2.85vw,12px)}
+#ak328 .akunit .akhp .akvalues .akicon{width:.94em;height:.94em}
+#ak328 .akSocket {
+  position:absolute;z-index:4;pointer-events:none;left:50%;bottom:3px;
+  width:23%;aspect-ratio:1;transform:translateX(-50%);
+  background:linear-gradient(150deg,#fff4ba,#c28b48 38%,#664123 64%,#ffd888);
+}
+#ak328 .akSocket,#ak328 .akSocket::before,#ak328 .akSocket::after {
+  clip-path:polygon(50% 0,96% 24%,96% 76%,50% 100%,4% 76%,4% 24%);
+}
+#ak328 .akSocket::before,#ak328 .akSocket::after{content:"";position:absolute;inset:1.5px}
+#ak328 .akSocket::before{background:linear-gradient(#100e1d,#765874)}
+#ak328 .akSocket::after{inset:3px;background:linear-gradient(155deg,#141023 20%,#35243c 70%,#59415b);box-shadow:inset 0 3px 4px #06030b}

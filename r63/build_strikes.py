@@ -1,4 +1,5 @@
 """python3 build_strikes.py Arena_Kart_R63_TEST.html output.html"""
+from field import apply
 import hashlib
 import json
 from pathlib import Path
@@ -68,7 +69,7 @@ def build(source, output):
       const strips=role ? [...positions].filter(([id])=>!id.startsWith('portal:')).map(([,p])=>p) : [];
       items.push({family,strips,still:reduced,kind:e.kind""")
     fx = fx.replace('life:reduced?180:', "life:reduced&&e.kind!=='damage'?180:")
-    output.write_bytes(data[:start] + fx.encode() + data[end:])
+    output.write_bytes(apply(data[:start] + fx.encode() + data[end:]))
 
 
 if __name__ == '__main__':
