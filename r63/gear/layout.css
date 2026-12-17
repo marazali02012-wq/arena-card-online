@@ -1,5 +1,5 @@
-#ak328 .akspells {grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)!important}
-#ak328 #ak56end {grid-column:2!important;grid-row:1}
+#ak328 .akspells {grid-template-columns:minmax(0,1fr) 17% minmax(0,1.16fr)!important}
+#ak328 #ak56end {grid-column:3!important;grid-row:1}
 #ak328 #kitOpen {grid-column:1;grid-row:1;color:#ffe5a4;font-weight:900;background:linear-gradient(#56412d,#261a22);border:1px solid #d29a53;border-radius:6px}
 #ak328 .kitTray,#ak328.kitMode .akhand {display:none!important}
 #ak328.kitMode .kitTray {display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;min-height:0;touch-action:none}
@@ -46,3 +46,12 @@
 #kitEditor .kitHelp{color:#c1cfdf;font-size:11px;line-height:1.35}
 #kitEditor .kitInfo button{max-width:84px}
 #ak328 .akfoot #akmsg{font-size:clamp(8px,2.6vw,11px)}
+#ak328 #akOffer {grid-column:2;grid-row:1;background:linear-gradient(#7d3946,#351527);border:1px solid #e09c73;color:#fff4cd;border-radius:6px;font:bold 11px system-ui}
+#ak328 #kitOpen {font-size:clamp(9px,3vw,13px)}
+.akOfferDialog {width:min(78vw,310px);background:#201b2b;color:#ffe6b4;border:2px solid #ce9e58;border-radius:14px;font:14px system-ui}
+.akOfferDialog::backdrop {background:#0b0616bc}
+.akOfferDialog section,.akOfferDialog footer {display:grid;gap:6px}
+.akOfferDialog footer {grid-template-columns:1fr 1fr;margin-top:16px}
+.akOfferDialog button {background:#383249;color:#fff1d4;border:1px solid #766482;border-radius:7px;min-height:42px}
+.akOfferDialog [aria-pressed=true],.akOfferDialog footer button:last-child {background:#783545;border-color:#ffc075}
+.akOfferDialog button:disabled,#ak328 #akOffer:disabled {opacity:.5}

@@ -67,6 +67,26 @@ while((await state()).playing){
  if(turns===3)await p.setViewportSize({width:360,height:800})
  if(turns===5)await p.setViewportSize({width:390,height:844})
  const dims=p.viewportSize()
+ if([2,3,5].includes(turns)){
+  const gear=turns===2
+  if(gear)await p.tap('#kitOpen')
+  await p.tap('#akOffer')
+  await p.tap('.akOfferDialog section button:first-child')
+  await shot('offer'+dims.width)
+  if(turns===5){
+   await p.tap('.akOfferDialog footer button:first-child')
+   assert.deepEqual(await state(),s)
+  }else{
+   await p.tap('.akOfferDialog footer button:last-child')
+   const n=await state()
+   assert(n.sacrificed&&await p.isDisabled('#akOffer'))
+   assert(n.sides.ally.energy>s.sides.ally.energy)
+   assert.equal(n.kit.length,s.kit.length-Number(gear))
+   assert.equal(n.hand.length,s.hand.length-Number(!gear))
+   assert.deepEqual(n.units,s.units)
+   s=n
+  }
+ }
  while(s.nextLane>=0){
   const c=s.hand.find(c=>c.cost<=s.sides.ally.energy)
   if(!c)break

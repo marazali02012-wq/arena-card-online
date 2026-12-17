@@ -35,3 +35,20 @@ duel.begin(1);duel.end(2);
 const [first,second]=duel.snapshot().last;
 assert(first.dead);assert.notEqual(first.targetInstance,second.targetInstance);
 console.log('59 items, stale turns, shifting, bot and lethal retargeting passed');
+{
+ const e=engine.create([{...unit(),cost:9},unit()],[unit()],kit(0));
+ assert(!e.sacrifice('unit','enemy:0',1));
+ assert(!e.sacrifice('gear',0,0));
+ assert(e.sacrifice('unit','ally:0',1));
+ assert.equal(e.snapshot().a.energy,10);
+ assert.equal(e.snapshot().a.hand.length,1);
+ assert(!e.sacrifice('gear',0,1));
+ assert(e.end(1)&&e.reply(1)&&e.begin(1));
+ const f=engine.create([unit()],[unit()],kit(0));
+ assert(f.sacrifice('gear',0,1));
+ assert(!f.sacrifice('gear',1,1));
+ assert(!f.snapshot().a.kit.includes(0));
+ assert(f.snapshot().b.kit.includes(0));
+ assert(f.end(1)&&!f.sacrifice('gear',1,1)&&f.reply(1)&&f.begin(1));
+ assert(f.sacrifice('gear',1,2));
+}

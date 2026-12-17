@@ -7,6 +7,7 @@ function closeKit(){
  for(const el of root.querySelectorAll('.kitValid'))el.classList.remove('kitValid');
 }
 function showKit(s){
+ $("#akOffer").disabled=!s.turnReady||s.sacrificed||s.sides.ally.energy>=s.sides.ally.energyCap||!(kitPage<0?s.hand:s.kit).length;
  if(!s.turnReady||!s.kit.length)closeKit();
  kitButton.disabled=!s.turnReady||!s.kit.length;
  const pages=Math.ceil(s.kit.length/4);
@@ -98,3 +99,32 @@ root.addEventListener('click',e=>{
  if(!enemy&&kitPage<0&&s.kit.length)kitButton.click();
  status(AKGear.colors[u.color][0]+' veya gümüş · Boş yuva');
 },true);
+$('#akOffer').onclick=()=>{
+ const s=api().state(),side=s.sides.ally,gear=kitPage>=0;
+ if(!s.turnReady||s.sacrificed)return;
+ const cards=gear?s.kit.slice(kitPage*4,kitPage*4+4).map(i=>AKGear.items[i]):s.hand;
+ const dlg=document.createElement('dialog');
+ dlg.className='akOfferDialog';
+ dlg.innerHTML='<strong></strong><p>Turda bir kez. Seçtiğin kart bu maçtan çıkar.</p><section></section><footer><button>Vazgeç</button><button disabled>Feda et</button></footer>';
+ dlg.querySelector('strong').textContent=gear?'Ekipman feda et':'Birlik feda et';
+ const [cancel,submit]=dlg.querySelectorAll('footer button');
+ cancel.onclick=()=>dlg.close();
+ dlg.onclose=()=>dlg.remove();
+ for(const card of cards){
+   const b=document.createElement('button'),gain=Math.min(card.cost,side.energyCap-side.energy);
+   b.disabled=gain<=0;
+   b.textContent=(gear?card.name:info(card.type).name)+' · +'+gain+' enerji';
+   b.onclick=()=>{
+     for(const other of dlg.querySelectorAll('section button'))other.setAttribute('aria-pressed',String(other===b));
+     submit.disabled=false;
+     submit.onclick=()=>{
+       submit.disabled=true;
+       const ok=api().sacrifice(gear?'gear':'unit',card.id,s.turn);
+       dlg.close();pick=spell=null;closeKit();refresh();
+       status(ok?'Kart feda edildi · +'+gain+' enerji':'Hamle geçersiz');
+     };
+   };
+   dlg.querySelector('section').append(b);
+ }
+ document.body.append(dlg);dlg.showModal();
+};

@@ -20,3 +20,7 @@ Tank mavi, çevik sarı, menzilli yeşil, büyü ve destek mor, diğerleri kız�
 ## Kontroller
 
 `node tests/catalog.cjs`, ardından `node tests/equipment.cjs index.html`, `node tests/motor.cjs index.html`, `node tests/field.cjs index.html` ve `node tests/strikes.cjs index.html` çalıştırılır. Tarayıcı denemesi Playwright ile Chromium gerektirir. Boş bir çıktı dizininde `node /yol/r63/tests/gear-browser.cjs /yol/index.html` çalıştırılır.
+
+## Feda
+
+[GameSkinny maç rehberi](https://www.gameskinny.com/tips/card-monsters-3-minute-duels-match-strategy-guide/) ve başlangıç rehberindeki feda işlemi oyuncuya açıktır. Botun karar sistemi değişmedi. Birlik elinde veya açık ekipman sayfasında **Feda** düğmesine dokunun. Kartı seçip onaylayınca kart yalnızca bu maçtan çıkar. İki tür için ortak sınır turda bir karttır. İade kart maliyetiyle ve 10 enerji tavanına kalan alanla sınırlıdır. Enerji doluyken düğme kapanır.

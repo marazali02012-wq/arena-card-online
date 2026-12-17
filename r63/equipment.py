@@ -24,6 +24,20 @@ def integrate(data):
     edit('removeSlot(t.board,k);promote(t);}', 'removeSlot(t.board,k);promote(t);}\n      }')
     edit("strike(b,a,'enemy');", "AKGear.bot(b,a.board,priority);strike(b,a,'enemy');")
     edit('snapshot,play:(h,p,token)', """snapshot,
+    sacrifice:(kind,id,token)=>{
+      if(finished||phase!=='plan'||token!==turn||a.spentTurn===turn||a.energy>=maxEnergy)return false;
+      const gear=kind==='gear';
+      if(!gear&&kind!=='unit')return false;
+      const list=gear?a.kit:a.hand;
+      const i=gear?list.indexOf(id):list.findIndex(c=>c.instance===id);
+      if(i<0)return false;
+      const cost=gear?AKGear.items[id].cost:list[i].cost;
+      if(!Number.isFinite(cost)||cost<=0)return false;
+      list.splice(i,1);
+      a.energy=Math.min(maxEnergy,a.energy+cost);
+      a.spentTurn=turn;
+      return true;
+    },
     equip:(pos,id,token)=>!finished&&phase==='plan'&&token===turn&&AKGear.equip(a,pos,id),
     play:(h,p,token)""")
     edit('damage+=Math.min(u.atk,v.hp);\n       if((v.hp-=u.atk)<=0)', '''const hp=v.hp;
@@ -33,7 +47,7 @@ def integrate(data):
     edit('return c&&d?{id,name:c.name', 'return c&&d?{id,color:AKGear.colorOf(r),name:c.name')
     edit('g=AK38Turn.create(a,enemy);', 'g=AK38Turn.create(a,enemy,AKGear.load());')
     edit('type:c.id,team,lane:visual(p)', 'type:c.id,color:c.color,gear:c.gear,armor:c.armor||0,team,lane:visual(p)')
-    edit('return {playing,paused:s.phase', 'return {playing,kit:s.a.kit.slice(),paused:s.phase')
+    edit('return {playing,paused:s.phase', 'return {playing,sacrificed:s.a.spentTurn===s.turn,kit:s.a.kit.slice(),paused:s.phase')
     edit('return {id:++seq,kind,source:', 'return {id:++seq,kind,family:e.role,absorbed:e.absorbed,source:')
     edit("target.hp=hit.remaining;changed();", "target.hp=hit.remaining;target.armor=hit.armor;changed();")
     edit("return {start,state,preview,play,end,quit,fx()", """function equip(lane,id,turn,instance){
@@ -41,7 +55,12 @@ def integrate(data):
    if(!s.turnReady||s.turn!==turn||!s.units.some(u=>u.team==='ally'&&u.lane===lane&&u.id===instance))return false;
    return g.equip(lanes[lane],id,turn);
  }
- return {start,state,preview,play,equip,end,quit,fx()""")
+ function sacrifice(kind,id,turn){
+   if(!state().turnReady)return false;
+   const key=kind==='unit'?internal().a.hand.find(c=>handID(c)===id)?.instance:id;
+   return g.sacrifice(kind,key,turn);
+ }
+ return {start,state,preview,play,equip,sacrifice,end,quit,fx()""")
     edit("items.push({family,strips", "items.push({family:e.family||family,absorbed:e.absorbed,strips")
     edit("if(f.amount>0){", "if(f.amount>0||f.absorbed){")
     edit("label='−'+Math.round(f.amount)", """label=f.amount?'−'+Math.round(f.amount):'Blok';
@@ -59,7 +78,7 @@ def interface(data):
     root = "(()=>{const root=document.createElement('div');root.id='ak328';"
     once(root, (ROOT/'view.js').read_text()+'\n'+root)
     once('<div class="akspells"><button type="button" id="ak56end"',
-         '<div class="akspells"><button type="button" id="kitOpen">EKİPMAN</button><button type="button" id="ak56end"')
+         '<div class="akspells"><button type="button" id="kitOpen">EKİPMAN</button><button type="button" id="akOffer">FEDA</button><button type="button" id="ak56end"')
     once('<div class="akhand"></div>', '<div class="akhand"></div><div class="kitTray"></div>')
     once('let ak17Drag=null,ak17Suppress=0;', 'let ak17Drag=null,ak17Suppress=0;\n'+(ROOT/'battle.js').read_text())
     once('if(!s.playing){ak20Close();ak17Cancel();', 'if(!s.playing){closeKit();ak20Close();ak17Cancel();')
