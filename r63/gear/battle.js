@@ -1,23 +1,26 @@
 const kitButton=$('#kitOpen'),kitTray=$('.kitTray');
-let kitPage=-1,gearPick=null,kitKey='',kitDrag=null;
+const MIXED=-2,UNITS=-1;
+let kitPage=MIXED,gearPick=null,kitKey='',kitDrag=null;
 function closeKit(){
- kitPage=-1;gearPick=null;kitKey='';kitTray.replaceChildren();
+ kitPage=MIXED;gearPick=null;kitKey='';kitTray.replaceChildren();
  kitDrag?.ghost?.remove();kitDrag=null;
- root.classList.remove('kitMode');
+ root.classList.remove('kitMode','kitMixed');
  for(const el of root.querySelectorAll('.kitValid'))el.classList.remove('kitValid');
 }
 function showKit(s){
- $("#akOffer").disabled=!s.turnReady||s.sacrificed||s.sides.ally.energy>=s.sides.ally.energyCap||!(kitPage<0?s.hand:s.kit).length;
- if(!s.turnReady||!s.kit.length)closeKit();
+ if(!s.kit.length)kitPage=UNITS;
+ const mixed=kitPage===MIXED,pages=Math.ceil(s.kit.length/4);
+ $('#akOffer').disabled=!s.turnReady||s.sacrificed||s.sides.ally.energy>=s.sides.ally.energyCap||
+   !(mixed?s.hand.length+s.kit.length:kitPage===UNITS?s.hand.length:s.kit.length);
  kitButton.disabled=!s.turnReady||!s.kit.length;
- const pages=Math.ceil(s.kit.length/4);
- text('#kitOpen',kitPage<0?'EKİPMAN · '+s.kit.length:kitPage+1<pages?'DİĞERLERİ ›':'‹ BİRLİKLER');
- if(kitPage<0)return;
- root.classList.add('kitMode');
+ text('#kitOpen',mixed?'EKİPMAN · '+s.kit.length:kitPage===UNITS?'KARMA EL':kitPage+1<pages?'DİĞERLERİ ›':'BİRLİKLER · '+s.hand.length);
+ root.classList.toggle('kitMixed',mixed);
+ root.classList.toggle('kitMode',kitPage>=0);
+ if(kitPage===UNITS)return;
  const key=JSON.stringify([s.kit,kitPage,gearPick,s.sides.ally.energy]);
  if(kitKey===key)return;
  kitKey=key;
- kitTray.innerHTML=s.kit.slice(kitPage*4,kitPage*4+4).map(id=>AKArmory.card(AKGear.items[id],id===gearPick)).join('');
+ kitTray.innerHTML=(mixed?s.kit.slice(0,2):s.kit.slice(kitPage*4,kitPage*4+4)).map(id=>AKArmory.card(AKGear.items[id],id===gearPick)).join('');
  for(const card of kitTray.children){
    card.classList.toggle('kitPoor',AKGear.items[+card.dataset.gear].cost>s.sides.ally.energy);
  }
@@ -31,12 +34,13 @@ function showKit(s){
 kitButton.onclick=()=>{
  const s=api().state();if(!s.turnReady)return;
  pick=spell=null;gearPick=null;ak17Cancel();
- if(++kitPage>=Math.ceil(s.kit.length/4))closeKit();
- refresh();status(kitPage<0?'Birlik seç':'Ekipman seç · Karta dokun veya sürükle');
+ const next=kitPage===MIXED?0:kitPage===UNITS?MIXED:kitPage+1>=Math.ceil(s.kit.length/4)?UNITS:kitPage+1;
+ closeKit();kitPage=next;
+ refresh();status(kitPage===MIXED?'Ekipman · Birlik':kitPage<0?'Birlik seç':'Ekipman seç · Karta dokun veya sürükle');
 };
 function selectGear(id){
  const s=api().state();if(!s.turnReady||!s.kit.includes(id))return;
- gearPick=id;showKit(s);
+ pick=spell=null;gearPick=id;showKit(s);
  const g=AKGear.items[id];
  const msg=AKGear.colors[g.color][0]+' · '+AKArmory.stats(g);
  status(s.sides.ally.energy<g.cost?'Yetersiz enerji · '+msg:msg);
@@ -85,7 +89,7 @@ root.addEventListener('click',e=>{
  const lane=e.target.closest('.aklane');if(!lane||!started)return;
  const s=api().state();
  if(!s.turnReady||pick!==null||spell!==null||e.target.closest('.ak19overflow'))return;
- if(kitPage>=0&&gearPick!==null){
+ if(gearPick!==null){
    e.stopImmediatePropagation();
    if(performance.now()>=ak17Suppress)useGear(e.clientX,e.clientY);
    return;
@@ -100,17 +104,20 @@ root.addEventListener('click',e=>{
  status(AKGear.colors[u.color][0]+' veya gümüş · Boş yuva');
 },true);
 $('#akOffer').onclick=()=>{
- const s=api().state(),side=s.sides.ally,gear=kitPage>=0;
+ const s=api().state(),side=s.sides.ally,mixed=kitPage===MIXED;
  if(!s.turnReady||s.sacrificed)return;
- const cards=gear?s.kit.slice(kitPage*4,kitPage*4+4).map(i=>AKGear.items[i]):s.hand;
+ const ids=mixed?s.kit.slice(0,2):kitPage===UNITS?[]:s.kit.slice(kitPage*4,kitPage*4+4);
+ const units=mixed?s.hand.filter(c=>root.querySelector('.akcard[data-id="'+c.id+'"]:not(.kitHidden)')):kitPage===UNITS?s.hand:[];
+ const cards=[...ids.map(id=>({...AKGear.items[id],gear:true})),...units];
  const dlg=document.createElement('dialog');
  dlg.className='akOfferDialog';
  dlg.innerHTML='<strong></strong><p>Turda bir kez. Seçtiğin kart bu maçtan çıkar.</p><section></section><footer><button>Vazgeç</button><button disabled>Feda et</button></footer>';
- dlg.querySelector('strong').textContent=gear?'Ekipman feda et':'Birlik feda et';
+ dlg.querySelector('strong').textContent=mixed?'Kart feda et':kitPage>=0?'Ekipman feda et':'Birlik feda et';
  const [cancel,submit]=dlg.querySelectorAll('footer button');
  cancel.onclick=()=>dlg.close();
  dlg.onclose=()=>dlg.remove();
  for(const card of cards){
+   const gear=!!card.gear;
    const b=document.createElement('button'),gain=Math.min(card.cost,side.energyCap-side.energy);
    b.disabled=gain<=0;
    b.textContent=(gear?card.name:info(card.type).name)+' · +'+gain+' enerji';
@@ -128,3 +135,9 @@ $('#akOffer').onclick=()=>{
  }
  document.body.append(dlg);dlg.showModal();
 };
+
+root.addEventListener('pointerdown',e=>{
+ if(gearPick!==null&&e.target.closest('.akcard')){
+   gearPick=null;showKit(api().state());
+ }
+},true);

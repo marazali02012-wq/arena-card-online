@@ -2,7 +2,7 @@
 
 `python3 build_strikes.py Arena_Kart_R63_TEST.html index.html` komutunu r63 dizininde çalıştırın. Kaynak SHA-256 denetlenir. Çıktı saha ve efekt yamalarını da içerir.
 
-Ana menüde **Ekipman** bölümünde üstteki sekiz eşyadan birini seçip çıkarın. Katalogdan bir eşya seçin, ekleyin ve kaydedin. Birliğin yuva kenarı uyum rengini gösterir. Savaşta **Ekipman** düğmesiyle birlik eli ve dört kartlık ekipman sayfaları arasında geçiş yapın. Eşyayı sahadaki kendi kartınıza sürükleyin veya önce eşyaya sonra karta dokunun. Dolu kartı seçerek eşyasını inceleyin.
+Ana menüde **Ekipman** bölümünde üstteki sekiz eşyadan birini seçip çıkarın. Katalogdan bir eşya seçin, ekleyin ve kaydedin. Birliğin yuva kenarı uyum rengini gösterir. Savaşta karma el solda iki ekipman, sağda iki birlik gösterir. Ekipman düğmesiyle eşya sayfalarına, ardından dört birlik kartına geçin. Karma El düğmesi veya sonraki tur ilk görünümü açar. Bu düzen mevcut eli gösterir, kart çekme kurallarını değiştirmez. Eşyayı sahadaki kendi kartınıza sürükleyin veya önce eşyaya sonra karta dokunun. Dolu kartı seçerek eşyasını inceleyin.
 
 ## Referans ve uyarlama
 

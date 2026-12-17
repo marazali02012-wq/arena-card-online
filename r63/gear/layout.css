@@ -63,3 +63,7 @@
  linear-gradient(-33deg,transparent 43%,#550811 44%,#ff6354 48% 54%,#550811 58%,transparent 59%);
 }
 #ak328 .kitIdle .akhp .akvalues b:first-child::after,#ak328 .kitBlocked::after {right:auto;width:12px}
+#ak328 .kitRow {display:grid;min-height:0;min-width:0;grid-template-columns:minmax(0,1fr)}
+#ak328.kitMixed .kitRow {grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#ak328.kitMixed .kitTray,#ak328.kitMixed .akhand {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;min-height:0;gap:5px}
+#ak328.kitMixed .akhand .kitHidden {display:none!important}

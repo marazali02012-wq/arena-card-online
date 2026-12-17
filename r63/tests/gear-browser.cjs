@@ -32,6 +32,17 @@ await p.click('#akHome [data-action=battle]')
 await p.waitForFunction(()=>AK56TurnState().turnReady)
 const state=()=>p.evaluate(()=>AK56TurnState())
 
+const mixed=async()=>{
+ for(let i=0;i<4&&!await p.locator('#ak328.kitMixed').count();i++)await p.tap('#kitOpen')
+ assert.equal(await p.locator('.kitTray button:visible').count(),2)
+}
+const allUnits=async()=>{
+ for(let i=0;i<4&&await p.locator('#ak328.kitMixed,#ak328.kitMode').count();i++)await p.tap('#kitOpen')
+ assert.equal(await p.locator('.akhand > :visible').count(),4)
+}
+await mixed()
+assert.equal(await p.locator('.akcard:visible').count(),2)
+await shot('mixed320')
 await p.tap('.akcard[data-id="1"]')
 const lane=await p.locator('.aklane[data-lane="1"]').boundingBox()
 const x=lane.x+lane.width/2,y=lane.y+lane.height*.74
@@ -69,7 +80,9 @@ while((await state()).playing){
  const dims=p.viewportSize()
  if([2,3,5].includes(turns)){
   const gear=turns===2
-  if(gear)await p.tap('#kitOpen')
+  await mixed()
+  await shot('mixed'+dims.width)
+  if(!gear)await allUnits()
   await p.tap('#akOffer')
   await p.tap('.akOfferDialog section button:first-child')
   await shot('offer'+dims.width)
@@ -91,11 +104,13 @@ while((await state()).playing){
   const c=s.hand.find(c=>c.cost<=s.sides.ally.energy)
   if(!c)break
   const lane=await p.locator('.aklane[data-lane="'+s.nextLane+'"]').boundingBox()
+  if(!await p.isVisible('.akcard[data-id="'+c.id+'"]'))await allUnits()
   await p.tap('.akcard[data-id="'+c.id+'"]')
   await p.touchscreen.tap(lane.x+lane.width/2,lane.y+lane.height*.71)
   const n=await state();assert.equal(n.hand.length,s.hand.length-1);s=n
  }
  if(s.kit.length&&[2,4,6].includes(turns)){
+  await mixed()
   await p.tap('#kitOpen')
   await shot('gear'+dims.width)
   await p.tap('#kitOpen')

@@ -79,10 +79,19 @@ def interface(data):
     once(root, (ROOT/'view.js').read_text()+'\n'+root)
     once('<div class="akspells"><button type="button" id="ak56end"',
          '<div class="akspells"><button type="button" id="kitOpen">EKİPMAN</button><button type="button" id="akOffer">FEDA</button><button type="button" id="ak56end"')
-    once('<div class="akhand"></div>', '<div class="akhand"></div><div class="kitTray"></div>')
+    once('<div class="akhand"></div>', '<div class="kitRow"><div class="kitTray"></div><div class="akhand"></div></div>')
     once('let ak17Drag=null,ak17Suppress=0;', 'let ak17Drag=null,ak17Suppress=0;\n'+(ROOT/'battle.js').read_text())
+    once('if(api().end()){pick=null;', 'if(api().end()){closeKit();pick=null;')
+    once('function clear(){ak20Close();','function clear(){closeKit();ak20Close();')
     once('if(!s.playing){ak20Close();ak17Cancel();', 'if(!s.playing){closeKit();ak20Close();ak17Cancel();')
     once('const displayed=AKLayout.handSlots(s.hand,handMemory);','showKit(s);const displayed=AKLayout.handSlots(s.hand,handMemory);')
+    once('for(const c of s.hand){const el=root.querySelector', '''if(root.classList.contains('kitMixed')){
+ const slots=[...$('.akhand').children];
+ const visible=slots.filter(el=>el.dataset.id).slice(0,2);
+ for(const el of slots)if(!el.dataset.id&&visible.length<2)visible.push(el);
+ for(const el of slots)el.classList.toggle('kitHidden',!visible.includes(el));
+}
+for(const c of s.hand){const el=root.querySelector''')
     once('const el=v.el;el.style.left=', 'const el=v.el;AKArmory.socket(el,u);el.style.left=')
     once('12 deste · 4 el · 3 ana yuva</p>', """12 birlik · 8 ekipman · 3 yuva</p>${btn('Ekipman · 59','data-armory="1"','')}""")
     once('if(d.action===\'battle\'){start();return}', "if(d.armory){AKArmory.editor();return}if(d.action==='battle'){start();return}")
