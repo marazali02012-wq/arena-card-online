@@ -23,7 +23,7 @@ Tank mavi, çevik sarı, menzilli yeşil, büyü ve destek mor, diğerleri kız�
 
 ## Feda
 
-[GameSkinny maç rehberi](https://www.gameskinny.com/tips/card-monsters-3-minute-duels-match-strategy-guide/) ve başlangıç rehberindeki feda işlemi oyuncuya açıktır. Botun karar sistemi değişmedi. Birlik elinde veya açık ekipman sayfasında **Feda** düğmesine dokunun. Kartı seçip onaylayınca kart yalnızca bu maçtan çıkar. İki tür için ortak sınır turda bir karttır. İade kart maliyetiyle ve 10 enerji tavanına kalan alanla sınırlıdır. Enerji doluyken düğme kapanır.
+[GameSkinny maç rehberi](https://www.gameskinny.com/tips/card-monsters-3-minute-duels-match-strategy-guide/) ve başlangıç rehberindeki feda işlemi oyuncuya açıktır. Arena Kart botu yalnızca sahası boşken ve elindeki hiçbir birliğe enerjisi yetmezken feda seçeneğini değerlendirir. Hemen birlik oynatacak en düşük maliyetli ekipmanı feda eder. Birlik elinde veya açık ekipman sayfasında **Feda** düğmesine dokunun. Kartı seçip onaylayınca kart yalnızca bu maçtan çıkar. İki tür için ortak sınır turda bir karttır. İade kart maliyetiyle ve 10 enerji tavanına kalan alanla sınırlıdır. Enerji doluyken düğme kapanır.
 
 ## Konum uyarısı
 

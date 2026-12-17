@@ -23,21 +23,36 @@ def integrate(data):
     edit('damage:u.atk,remaining:', 'role,absorbed,armor:v.armor||0,damage:power-absorbed,remaining:')
     edit('removeSlot(t.board,k);promote(t);}', 'removeSlot(t.board,k);promote(t);}\n      }')
     edit("strike(b,a,'enemy');", "AKGear.bot(b,a.board,priority);strike(b,a,'enemy');")
-    edit('snapshot,play:(h,p,token)', """snapshot,
-    sacrifice:(kind,id,token)=>{
-      if(finished||phase!=='plan'||token!==turn||a.spentTurn===turn||a.energy>=maxEnergy)return false;
+    edit('  function end(expected){', '''  function sacrifice(side,kind,id){
+      if(side.spentTurn===turn||side.energy>=maxEnergy)return false;
       const gear=kind==='gear';
       if(!gear&&kind!=='unit')return false;
-      const list=gear?a.kit:a.hand;
+      const list=gear?side.kit:side.hand;
       const i=gear?list.indexOf(id):list.findIndex(c=>c.instance===id);
       if(i<0)return false;
       const cost=gear?AKGear.items[id].cost:list[i].cost;
       if(!Number.isFinite(cost)||cost<=0)return false;
       list.splice(i,1);
-      a.energy=Math.min(maxEnergy,a.energy+cost);
-      a.spentTurn=turn;
+      side.energy=Math.min(maxEnergy,side.energy+cost);
+      side.spentTurn=turn;
       return true;
-    },
+  }
+  function end(expected){''')
+    edit('for(const move of choose(b,a.board,turn)){', '''let moves=choose(b,a.board,turn);
+    if(!moves.length&&!b.board.some(Boolean)&&b.hand.length&&!b.hand.some(c=>c.cost<=b.energy)){
+      const options=b.kit.map(id=>AKGear.items[id]).sort((x,y)=>x.cost-y.cost);
+      for(const item of options){
+        const energy=Math.min(maxEnergy,b.energy+item.cost);
+        const plan=choose({...b,energy},a.board,turn);
+        if(plan.length&&sacrifice(b,'gear',item.id)){
+          moves=plan;
+          break;
+        }
+      }
+    }
+    for(const move of moves){''')
+    edit('snapshot,play:(h,p,token)', """snapshot,
+    sacrifice:(kind,id,token)=>!finished&&phase==='plan'&&token===turn&&sacrifice(a,kind,id),
     equip:(pos,id,token)=>!finished&&phase==='plan'&&token===turn&&AKGear.equip(a,pos,id),
     play:(h,p,token)""")
     edit('damage+=Math.min(u.atk,v.hp);\n       if((v.hp-=u.atk)<=0)', '''const hp=v.hp;

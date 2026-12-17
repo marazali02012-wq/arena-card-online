@@ -52,3 +52,14 @@ console.log('59 items, stale turns, shifting, bot and lethal retargeting passed'
  assert(f.end(1)&&!f.sacrifice('gear',1,1)&&f.reply(1)&&f.begin(1));
  assert(f.sacrifice('gear',1,2));
 }
+for(const cost of [4,5,6,9]){
+ const game=engine.create([unit()],[{...unit(),cost}],kit(0));
+ assert(game.end(1)&&game.reply(1));
+ const {a,b}=game.snapshot();
+ assert.equal(b.spentTurn===1,cost===5||cost===6);
+ assert.equal(!!b.board[0],cost<=6);
+ assert.equal(b.energy,cost===9?4:0);
+ assert.equal(a.kit.length,8);
+ assert.equal(b.kit.length,cost===5||cost===6?7:8);
+ if(cost===5)assert(!b.kit.includes(0));
+}
