@@ -21,7 +21,7 @@ function paired(play, count=100) {
 }
 const fs=require('fs')
 const src=fs.readFileSync(process.argv[2]||'index.html','utf8')
-const code=src.slice(src.indexOf('const AK38Turn=')).split('\n})();')[0]+'\n})();'
+const code=require('./gear-source.cjs')(src)+src.slice(src.indexOf('const AK38Turn=')).split('\n})();')[0]+'\n})();'
 const planner=code.replace('if(turn>1)next(b);','next(b);').replace('return Object.freeze({create,','return Object.freeze({choose,create,')
 const cards=JSON.parse(fs.readFileSync(require('path').join(__dirname,'cards.json')))
 const engine=Function(planner+';return AK38Turn')()

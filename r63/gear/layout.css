@@ -1,0 +1,48 @@
+#ak328 .akspells {grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)!important}
+#ak328 #ak56end {grid-column:2!important;grid-row:1}
+#ak328 #kitOpen {grid-column:1;grid-row:1;color:#ffe5a4;font-weight:900;background:linear-gradient(#56412d,#261a22);border:1px solid #d29a53;border-radius:6px}
+#ak328 .kitTray,#ak328.kitMode .akhand {display:none!important}
+#ak328.kitMode .kitTray {display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;min-height:0;touch-action:none}
+#ak328.kitMode .akfoot {grid-template-columns:1fr;justify-content:center}
+#ak328.kitMode #akreserve {display:none}
+#ak328 .akSocket {background:var(--tone);width:22%;bottom:3px}
+#ak328 .akSocket.filled::after {background:#2f2937}
+#ak328 .akSocket svg {position:absolute;width:85%;height:85%;inset:7.5%;z-index:1}
+#ak328 .kitArmor {position:absolute;bottom:26px;right:1px;z-index:4;background:linear-gradient(135deg,#88d3ff,#183969 58%);border:1px solid #d5f1ff;border-radius:45% 45% 55% 55%;padding:2px;color:white;font:bold 10px system-ui;min-width:17px;text-align:center;text-shadow:0 1px 2px black}
+#ak328 .akunit.kitValid {outline:2px solid #8cffbc;outline-offset:1px}
+#ak328 .kitCard,#kitEditor .kitCard {
+ position:relative;display:flex;flex-direction:column;align-items:stretch;min-height:0;min-width:0;
+ border:2px solid var(--tone);border-radius:7px;color:#fff4d0;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 37%,var(--tone),#221626 79%);
+ padding:1px;box-shadow:inset 0 0 0 1px #281927,inset 0 0 9px #160f14;
+ cursor:pointer;user-select:none;touch-action:pan-y;font:700 10px system-ui;text-shadow:0 1px #170f12;
+}
+#ak328 .kitCard{touch-action:none}
+.kitCard .kitArt {display:flex;flex:1;min-height:0;justify-content:center;padding:4px}
+.kitCard svg {width:100%;height:100%;filter:drop-shadow(1px 2px 1px #191021)}
+.kitCard .kitGem{position:absolute;left:1px;top:1px;background:linear-gradient(130deg,#92edff,#164789 65%);border:1px solid #bdedff;border-radius:7px;min-width:15px;font-size:11px;color:white;z-index:1}
+.kitCard strong,.kitCard small{display:block;background:#1d1525ed;text-align:center;line-height:1.18;padding:2px 0}
+.kitCard small{color:#ffdb96;font-size:10px}
+#ak328 .kitCard[aria-pressed=true],#kitEditor .kitCard[aria-pressed=true]{border-color:#fff;box-shadow:inset 0 0 10px #fff4be}
+#kitEditor .kitCard[aria-pressed=true]::after {content:"✓";position:absolute;right:2px;top:2px;background:#164837;padding:2px 4px;color:#bcffcf;border-radius:5px}
+#ak328 .kitPoor{filter:saturate(.36);opacity:.75}
+#ak328 .kitFloat {pointer-events:none;position:fixed;width:66px;height:88px;transform:translate(-50%,-90%);z-index:999}
+#kitEditor[open]{display:flex!important;position:fixed;inset:0;margin:auto;box-sizing:border-box;flex-direction:column;width:min(96vw,520px);height:min(94dvh,790px);padding:10px;gap:8px;border:2px solid #d0a05c;border-radius:14px;background:linear-gradient(#252336,#111723);color:#fff1cf;font:12px system-ui;overflow:hidden}
+#kitEditor::backdrop{background:#070710de}
+#kitEditor header,#kitEditor footer,#kitEditor .kitInfo{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#kitEditor h2{font:700 18px Georgia;margin:3px 0}
+#kitEditor header small{letter-spacing:1.4px;color:#d6b488}
+#kitEditor button{cursor:pointer;font:bold 12px system-ui;color:#ffe6ac;border:1px solid #967144;background:#332939;border-radius:6px;padding:7px}
+#kitEditor button:disabled{opacity:.5}
+#kitEditor button[data-do=save],#kitEditor .kitTabs [aria-pressed=true]{background:#f1cb82;color:#281b2a}
+#kitEditor .kitBelt{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;min-height:32px}
+#kitEditor .kitBelt button{padding:1px;border-color:var(--tone)}
+#kitEditor .kitBelt svg{width:100%;max-height:36px;display:block}
+#kitEditor .kitInfo{background:#12121f;border-radius:6px;padding:7px;line-height:1.5;min-height:54px}
+#kitEditor .kitTabs{display:flex;gap:3px;flex-wrap:wrap}
+#kitEditor .kitTabs button{flex:1;font-size:10px;padding:6px 2px}
+#kitEditor .kitList{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:116px;gap:6px;padding:2px;touch-action:pan-y;overscroll-behavior:contain}
+@media(max-height:650px){#ak328 .kitCard strong{font-size:8px}#kitEditor[open]{gap:5px;padding:7px}}
+#kitEditor .kitHelp{color:#c1cfdf;font-size:11px;line-height:1.35}
+#kitEditor .kitInfo button{max-width:84px}
+#ak328 .akfoot #akmsg{font-size:clamp(8px,2.6vw,11px)}

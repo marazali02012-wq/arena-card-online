@@ -72,5 +72,19 @@ const AKGear=(()=>{
      if(best!==null)equip(side,p,best);
    }
  }
- return {items,colors,defaults,valid,colorOf,slots,reason,equip,attacks,damage,bot};
+ const storageKey='arenaKart.r63.kit.v1';
+ let current;
+ function load(){
+   if(!current){
+     try{current=JSON.parse(localStorage.getItem(storageKey))}catch{}
+     if(!valid(current))current=defaults.slice();
+   }
+   return current.slice();
+ }
+ function save(ids){
+   if(!valid(ids))return false;
+   current=ids.slice();
+   try{localStorage.setItem(storageKey,JSON.stringify(ids));return true}catch{return false}
+ }
+ return {items,colors,defaults,valid,load,save,colorOf,slots,reason,equip,attacks,damage,bot};
 })();
