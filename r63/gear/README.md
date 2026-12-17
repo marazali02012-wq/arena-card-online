@@ -24,3 +24,7 @@ Tank mavi, çevik sarı, menzilli yeşil, büyü ve destek mor, diğerleri kız�
 ## Feda
 
 [GameSkinny maç rehberi](https://www.gameskinny.com/tips/card-monsters-3-minute-duels-match-strategy-guide/) ve başlangıç rehberindeki feda işlemi oyuncuya açıktır. Botun karar sistemi değişmedi. Birlik elinde veya açık ekipman sayfasında **Feda** düğmesine dokunun. Kartı seçip onaylayınca kart yalnızca bu maçtan çıkar. İki tür için ortak sınır turda bir karttır. İade kart maliyetiyle ve 10 enerji tavanına kalan alanla sınırlıdır. Enerji doluyken düğme kapanır.
+
+## Konum uyarısı
+
+5165 kaydındaki konum işaretinden uyarlanan kırmızı çarpı, o yuvadan yapılamayan saldırıyı gösterir. Soldaki ek saldırı etiketi ve alt sıradaki ana saldırı birbirinden bağımsız değerlendirilir. Yuva kaydığında gösterge motorun hedef sırasına göre güncellenir.

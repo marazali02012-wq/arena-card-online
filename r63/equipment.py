@@ -46,7 +46,7 @@ def integrate(data):
        if(v.hp<=0)''')
     edit('return c&&d?{id,name:c.name', 'return c&&d?{id,color:AKGear.colorOf(r),name:c.name')
     edit('g=AK38Turn.create(a,enemy);', 'g=AK38Turn.create(a,enemy,AKGear.load());')
-    edit('type:c.id,team,lane:visual(p)', 'type:c.id,color:c.color,gear:c.gear,armor:c.armor||0,team,lane:visual(p)')
+    edit('type:c.id,team,lane:visual(p)', 'type:c.id,active:AK38Turn.priority(c.role,p).length>0,extraActive:AK38Turn.priority(AKGear.items[c.gear]?.extra,p).length>0,color:c.color,gear:c.gear,armor:c.armor||0,team,lane:visual(p)')
     edit('return {playing,paused:s.phase', 'return {playing,sacrificed:s.a.spentTurn===s.turn,kit:s.a.kit.slice(),paused:s.phase')
     edit('return {id:++seq,kind,source:', 'return {id:++seq,kind,family:e.role,absorbed:e.absorbed,source:')
     edit("target.hp=hit.remaining;changed();", "target.hp=hit.remaining;target.armor=hit.armor;changed();")

@@ -69,10 +69,19 @@ const AKArmory=(()=>{
    paint();dlg.showModal();
  }
  function socket(el,u){
-   const socket=el.querySelector('.akSocket'),key=[u.color,u.gear,u.armor].join('/');
+   const socket=el.querySelector('.akSocket'),key=[u.color,u.gear,u.armor,u.active,u.extraActive].join('/');
    if(socket.dataset.key===key)return;
    socket.dataset.key=key;
    const g=items[u.gear];
+   el.classList.toggle('kitIdle',!u.active);
+   el.querySelector('.kitExtra')?.remove();
+   if(g?.extra){
+     const badge=document.createElement('b');
+     badge.className='kitExtra'+(u.extraActive?'':' kitBlocked');
+     badge.textContent=({magic:'✦',range:'➶',melee:'⚔'})[g.extra]+g.power;
+     badge.title=AKGear.slots[g.extra]+(u.extraActive?' · Etkin':' · Bu konumda pasif');
+     el.append(badge);
+   }
    socket.style.setProperty('--tone',colors[u.color][1]);
    socket.innerHTML=g?icons[g.id]:'';
    socket.classList.toggle('filled',!!g);

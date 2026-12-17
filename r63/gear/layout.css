@@ -55,3 +55,11 @@
 .akOfferDialog button {background:#383249;color:#fff1d4;border:1px solid #766482;border-radius:7px;min-height:42px}
 .akOfferDialog [aria-pressed=true],.akOfferDialog footer button:last-child {background:#783545;border-color:#ffc075}
 .akOfferDialog button:disabled,#ak328 #akOffer:disabled {opacity:.5}
+#ak328 .kitExtra {position:absolute;bottom:26px;left:1px;z-index:4;background:linear-gradient(#60431c,#2e1920);color:#ffe29b;border:1px solid #ebc87c;border-radius:6px;font:bold 10px system-ui;padding:2px}
+#ak328 .kitIdle .akhp .akvalues b:first-child {position:relative;color:#c8bbc2}
+#ak328 .kitIdle .akhp .akvalues b:first-child::after,#ak328 .kitBlocked::after {
+ content:"";position:absolute;inset:-1px;pointer-events:none;
+ background:linear-gradient(33deg,transparent 43%,#550811 44%,#ff6354 48% 54%,#550811 58%,transparent 59%),
+ linear-gradient(-33deg,transparent 43%,#550811 44%,#ff6354 48% 54%,#550811 58%,transparent 59%);
+}
+#ak328 .kitIdle .akhp .akvalues b:first-child::after,#ak328 .kitBlocked::after {right:auto;width:12px}
