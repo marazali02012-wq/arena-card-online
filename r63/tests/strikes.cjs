@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const html = require('node:fs').readFileSync(process.argv[2], 'utf8');
 const code = html.slice(html.indexOf('const AKFX=(()=>'), html.indexOf('const AK38Turn='));
 assert(!code.includes('flight-i*.055'));
-const fx = new Function(code+';return AKFX')();
+const fx = new Function('Path2D',code+';return AKFX')(class {});
 for (const family of ['melee','range','magic']) {
   for (const still of [false,true]) {
     for (const elapsed of [0,85,143,144,220,350]) {
@@ -14,7 +14,7 @@ for (const family of ['melee','range','magic']) {
         clip(rule){assert.equal(rule,'evenodd');clipped=true},
         save(){depth++}, restore(){depth--},
         fillText(label){labels.push(label)},
-        createLinearGradient(){return {addColorStop(){}}},
+        createRadialGradient(){return {addColorStop(){}}}, createLinearGradient(){return {addColorStop(){}}},
         stroke(){marks++}, fill(){marks++}
       },{get(obj,key){return obj[key]??((...args)=>{
         for(const arg of args)if(typeof arg==='number')assert(Number.isFinite(arg));
