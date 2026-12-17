@@ -28,3 +28,18 @@ for (const family of ['melee','range','magic']) {
   }
 }
 console.log('36 strike samples passed');
+assert(!html.includes('reaction.shatter(v.el)'));
+for (const still of [true,false]) {
+  let fragments=0, depth=0;
+  const gradient={addColorStop(){}};
+  const ctx=new Proxy({
+    save(){depth++},restore(){depth--},
+    createRadialGradient(){return gradient},
+    createLinearGradient(){return gradient},
+    rotate(){fragments++}
+  },{get(obj,key){return obj[key]??(()=>{})}});
+  fx.draw(ctx,{kind:'death',seed:42,still,target:{x:150,y:220,w:92,h:130}},.25);
+  assert.equal(fragments,still?0:8);
+  assert.equal(depth,0);
+}
+console.log('Stone fragments and reduced motion passed');
